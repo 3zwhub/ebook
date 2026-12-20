@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2장 DS부문 AX·PI의 현주소 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="2">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">2장 · DS부문 AX·PI의 현주소</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">1부 · 진단</div>
+    <div class="num">02</div>
+    <h1>DS부문 AX·PI의<br>현주소</h1>
+    <p class="subtitle">공개 자료로 재구성한 지난 14개월</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>2025년 10월 엔비디아와의 'AI 팩토리' 발표부터 2026년 11월 조직개편까지, DS부문의 AX·PI 움직임을 시간순으로 정리한다.</li>
+      <li>여섯 영역으로 나눠 강점과 공백을 진단한다. 도구와 인프라는 앞서 있고, 프로세스 재설계와 성과 측정은 뒤처져 있다.</li>
+      <li>5단계 성숙도 모델로 보면 DS부문은 '도입'과 '적용' 사이에 있다. 다음 고개는 'E2E 재설계'다.</li>
+    </ul>
+  </div>
+
+  <p>이 장의 진단은 전적으로 공개된 자료에 기댄다. 내부에서 보면 더 많은 일이 진행 중일 것이고, 일부 판단은 틀릴 수도 있다. 그럼에도 바깥에서 보이는 그림을 정리하는 데는 의미가 있다. 고객, 투자자, 인재 시장이 DS부문을 바라보는 시선이 바로 이 그림이기 때문이다.</p>
+
+  <h2><span class="sec-no">2.1</span><span class="t">지난 14개월의 움직임</span></h2>
+
+  <ol class="timeline wide" aria-label="DS부문 AX·PI 주요 움직임">
+    <li><span class="d">2025.10</span><span class="co">인프라</span><span class="m">엔비디아와 GPU 5만 장 이상 규모의 반도체 'AI 팩토리' 구축 발표. 실시간 디지털 트윈, 해외 거점 확장 계획</span></li>
+    <li><span class="d">2026.2</span><span class="co">제품</span><span class="m">세계 최초 HBM4 양산 출하</span></li>
+    <li><span class="d">2026.3</span><span class="co">R&amp;D·제조</span><span class="m">GTC 2026에서 설계부터 생산까지 에이전틱 AI 적용 사례 발표. 휴머노이드가 설비를 점검하는 자율 팹 구상 공개</span></li>
+    <li><span class="d">2026.5~6</span><span class="co">정책</span><span class="m">전사 외부 생성형 AI 공식 허용(보안 교육 이수자). 자체 모델 '가우스'와 병행하는 투트랙. DS부문은 승인 기반의 제한적 운영으로 보도</span></li>
+    <li><span class="d">2026.7</span><span class="co">조직</span><span class="m">AX팀을 'AX/PI센터'로 격상(보도)</span></li>
+    <li><span class="d">2026.8</span><span class="co">R&amp;D</span><span class="m">코딩 에이전트로 고객 맞춤형 SoC 검증 작업을 한 달 이상에서 이틀로 단축했다는 보도</span></li>
+    <li><span class="d">2026.9</span><span class="co">조직</span><span class="m">글로벌 제조&amp;인프라총괄 산하에 팹 자동화 로봇 전담 'AX/PI팀' 신설(보도). 첫 과제는 설비 예방보전</span></li>
+    <li><span class="d">2026.9</span><span class="co">플랫폼</span><span class="m">삼성 AI 포럼. DS 개발자 1만 명 이상이 코딩 에이전트 사용, AWS와 모델·비용 관리 게이트웨이 공동 개발 공개</span></li>
+    <li><span class="d">2026.11</span><span class="co">조직</span><span class="m">임원 인사와 조직개편. 메모리 개발 조직을 사업부장 직속으로, 시스템LSI 사업팀을 개발실로 격상</span></li>
+  </ol>
+
+  <h3>인프라: 가장 앞서 있는 영역</h3>
+  <p>2025년 10월 경주 APEC 계기에 발표된 엔비디아와의 협력은 규모 면에서 업계 최대급이다. GPU 5만 장 이상으로 반도체 AI 팩토리를 짓고, 엔비디아의 가속 연산 라이브러리와 Synopsys·Cadence·Siemens의 설계 소프트웨어를 결합해 회로 시뮬레이션, 검증, 제조 분석을 빠르게 하겠다는 계획이다. 실시간 디지털 트윈으로 생산 계획과 이상 감지, 물류 최적화를 하고, 이 인프라를 미국 테일러 등 해외 거점으로 넓힌다는 구상도 담겼다.<sup class="fn"><a href="#n1" id="r1">1</a></sup> 다만 2026년 말 현재 실제 설치 규모나 수율 개선 효과는 공개되지 않았다.</p>
+
+  <h3>R&amp;D: 에이전트가 먼저 들어간 곳</h3>
+  <p>2026년 3월 엔비디아 GTC에서 삼성 AI센터는 '설계·엔지니어링부터 생산까지 에이전틱 AI로 반도체 제조를 바꾸기'라는 주제로 발표했다. 메모리, 계산과학, 공정개발 조직이 함께 만든 에이전트 기반 아날로그 설계 흐름이 소개됐고, 2차 보도에 따르면 아날로그 설계 소요 시간을 약 절반으로 줄였다.<sup class="fn"><a href="#n2" id="r2">2</a></sup> 8월에는 고객 맞춤형 SoC 검증 작업이 한 달 이상에서 이틀로 줄었다는 보도가 나왔다. 단축된 것은 검증 환경 구축과 검증 단계이고 설계 전체는 아니며, 회사가 방법론을 공개하지는 않았다.<sup class="fn"><a href="#n3" id="r3">3</a></sup></p>
+
+  <h3>사무·개발 도구: 빗장이 풀렸다</h3>
+  <p>삼성은 2023년 DS부문의 민감 정보 입력 사고 이후 외부 생성형 AI를 막아 왔다. 2026년 6월 이 방침을 바꿔 보안 교육을 받은 임직원에게 외부 AI를 공식 허용했다. 사내 보안과 맞춤형 활용은 자체 모델 '가우스'가 맡고, 최신 모델의 성능은 외부 빅테크 모델로 흡수하는 투트랙이다. 다만 5월 보도에서 DS부문은 사내 결재를 거친 경우에만 제한적으로 쓰는 방침을 유지한다고 전해져, 부문 간 온도 차가 있다.<sup class="fn"><a href="#n4" id="r4">4</a></sup></p>
+  <p>9월 30일 삼성 AI 포럼에서는 개발 현장의 규모가 드러났다. DS부문 개발자 1만 명 이상이 아마존 베드록을 통해 Anthropic의 코딩 에이전트 Claude Code를 쓰고 있고, AWS코리아와 함께 사용자 신원, 팀별 예산, 사용 모델, 요청 비용을 관리하는 게이트웨이를 만들었다는 내용이다. 같은 자리에서 전영현 부회장은 에이전틱 AI가 일하는 방식과 조직 문화를 근본적으로 바꿀 것이라고 말했다.<sup class="fn"><a href="#n5" id="r5">5</a></sup></p>
+
+  <h3>조직: AX와 PI가 한 이름 아래로</h3>
+  <p>7월에는 AX팀이 'AX/PI센터'로 격상됐다는 보도가 나왔고, 9월에는 글로벌 제조&amp;인프라총괄 아래 팹 자동화 로봇을 맡는 'AX/PI팀'이 정식 조직이 됐다. 지난해 말 태스크포스로 출발한 이 팀의 첫 과제는 협력사와 현장 엔지니어가 맡아 온 설비 예방보전(PM)으로 알려졌다.<sup class="fn"><a href="#n6" id="r6">6</a></sup> AI 도입과 프로세스 혁신을 같은 조직 이름에 묶은 것은 이 책의 문제의식과 정확히 같은 방향이다.</p>
+
+  <h3>PI의 유산: N-ERP</h3>
+  <p>삼성전자는 2018년 10월 SAP, 삼성SDS와 함께 차세대 ERP(N-ERP) 프로젝트를 시작해 약 3년에 걸쳐 해외 법인부터 국내 사업장까지 순차 적용했다. 대용량 데이터 처리, 유연한 프로세스 구조, AI 기반 의사결정 지원과 OCR·RPA 자동화를 목표로 했다.<sup class="fn"><a href="#n7" id="r7">7</a></sup> 전사 단일 기준 정보와 표준 프로세스라는 이 유산은 에이전트 시대에 큰 자산이다. 에이전트는 표준화된 데이터와 API가 있는 곳에서 가장 잘 일하기 때문이다.</p>
+
+  <h2><span class="sec-no">2.2</span><span class="t">여섯 영역 진단</span></h2>
+
+  <figure>
+    <div class="table-title">표 2-1. DS부문 AX·PI 영역별 진단 (공개 자료 기준 필자 평가)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>영역</th><th>평가</th><th>근거</th><th>공백</th></tr></thead>
+      <tbody>
+        <tr><td>전략·리더십</td><td class="top">강</td><td>최고 경영진의 '에이전틱 AI' 메시지, AX/PI 조직 격상</td><td>사업 지표로 표현된 공개 목표 부재</td></tr>
+        <tr><td>인프라·도구</td><td class="top">강</td><td>GPU 5만 장급 AI 팩토리, 코딩 에이전트 1만 명+, 비용 관리 게이트웨이</td><td>도구가 조직별로 흩어질 위험</td></tr>
+        <tr><td>데이터</td><td>중</td><td>N-ERP 표준 기준 정보, 방대한 팹 데이터</td><td>설계·팹·경영 데이터를 잇는 공통 의미 체계(온톨로지)</td></tr>
+        <tr><td>프로세스</td><td class="muted">약</td><td>개별 과제 단위 성과(검증 2일, 아날로그 설계 단축)</td><td>조직 경계를 넘는 E2E 재설계 사례 미공개</td></tr>
+        <tr><td>조직·인재</td><td>중</td><td>전담 조직 신설, 개발자 대규모 활용</td><td>현업 챔피언 체계, 비개발 직군 확산, 평가 연계</td></tr>
+        <tr><td>측정·거버넌스</td><td class="muted">약</td><td>비용·예산 관리 체계 구축</td><td>성과 측정 공개 없음, 에이전트 권한·책임 체계</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>평가는 공개 자료로 확인할 수 있는 범위에 한정한 필자의 판단이다. 내부 현황과 다를 수 있다.</figcaption>
+  </figure>
+
+  <h3>강점: 빠른 출발</h3>
+  <p>국내 제조업에서 개발자 1만 명 이상이 코딩 에이전트를 쓰는 곳은 드물다. GPU 인프라, 엔비디아·EDA 3사와의 협력, 최고 경영진의 분명한 메시지까지 갖췄다. 외부 모델 허용과 비용 관리 게이트웨이처럼 '쓸 수 있게 만드는' 기반을 빠르게 깔았다는 것이 가장 큰 강점이다.</p>
+
+  <h3>공백: 과제는 있고 프로세스는 없다</h3>
+  <p>공개된 성과는 모두 <em>과제</em> 단위다. 검증 환경 구축이 빨라졌고, 아날로그 설계가 빨라졌다. 그런데 검증이 빨라진 뒤 그 앞뒤의 설계 변경 승인, 공정개발 협의, 양산 이관은 얼마나 빨라졌는지는 알 수 없다. 마이크론이 '수율과 생산량'이라는 사업 지표로 성과를 말한 것과 대조된다. 또 하나의 공백은 거버넌스다. 1만 명이 쓰는 에이전트가 어떤 시스템에 어떤 권한으로 접근하는지, 에이전트가 만든 결과에 누가 책임지는지에 대한 체계는 공개된 바가 없다.</p>
+
+  <h2><span class="sec-no">2.3</span><span class="t">성숙도로 본 위치</span></h2>
+
+  <ol class="flow" aria-label="AX·PI 성숙도 5단계">
+    <li><b>탐색</b>개인이 각자 실험. 정책은 금지 위주</li>
+    <li><b>도입</b>도구를 전사에 배포. 사용자 수로 성과를 잰다</li>
+    <li><b>적용</b>업무별 과제에서 효과 확인. 과제 수로 잰다</li>
+    <li><b>재설계</b>E2E 프로세스를 사람과 에이전트 협업 기준으로 다시 그린다. 사업 지표로 잰다</li>
+    <li><b>자율</b>에이전트가 운영의 기본 단위. 사람은 목표와 예외를 관리</li>
+  </ol>
+  <p class="flow-note">필자 제안 모델. DS부문 추정 위치는 2~3단계, 코딩 영역은 3단계.</p>
+
+  <p>이 모델에서 DS부문은 2단계(도입)와 3단계(적용) 사이에 있다. 코딩과 설계 검증처럼 에이전트가 먼저 들어간 영역은 3단계에 올라섰다. 문제는 3단계에서 4단계로 가는 고개가 가장 높다는 점이다. 도구를 나눠 주고 과제를 돌리는 일은 IT 조직과 혁신 조직이 할 수 있다. 그러나 프로세스를 다시 그리는 일은 조직의 경계, 권한, 평가 체계를 건드린다. 경영진이 직접 나서야 하는 이유다. 이 책의 3부는 이 고개를 넘는 방법을 다룬다.</p>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>DS부문은 AI 팩토리, 외부 모델 허용, 코딩 에이전트 1만 명, AX/PI 조직 격상까지 14개월 만에 빠르게 기반을 깔았다.</li>
+      <li>인프라와 리더십은 강하고, 프로세스 재설계와 성과 측정은 약하다.</li>
+      <li>공개된 성과는 과제 단위다. 사업 지표로 말하는 단계로 넘어가야 한다.</li>
+      <li>성숙도로는 '도입'과 '적용' 사이. 다음 고개인 'E2E 재설계'는 경영진의 결정이 필요한 영역이다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>우리 팀이 AI로 아낀 시간은 앞뒤 공정의 대기 시간 때문에 다시 사라지고 있지 않은가?</li>
+      <li>1만 명이 쓰는 에이전트의 권한과 책임은 지금 누가, 어떤 기준으로 관리하는가?</li>
+      <li>DX부문과 DS부문의 외부 AI 정책 차이는 보안상 필요한 차이인가, 정비가 필요한 차이인가?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">삼성전자 반도체 뉴스룸, "Samsung Teams With NVIDIA to Lead the Transformation of Global Intelligent Manufacturing Through New AI Megafactory", 2025.10; NVIDIA 보도자료 "NVIDIA and Samsung Build AI Factory". <a class="back" href="#r1">↩</a></li>
+      <li id="n2">삼성전자 반도체 테크 블로그, "Samsung Showcases Agentic AI-Driven Semiconductor Engineering Innovation at NVIDIA GTC 2026"; 아시아경제 영문판(2026.3.18). 아날로그 설계 단축률은 remio 등 2차 자료. <a class="back" href="#r2">↩</a></li>
+      <li id="n3">TrendForce, "AI Agents Enter Chipmaking: SK hynix Tests Back-End Deployment, Samsung Cuts SoC Verification to 2 Days", 2026.8.13(조선일보 인용); Xenospectrum 분석. <a class="back" href="#r3">↩</a></li>
+      <li id="n4">머니투데이, "삼성전자 DX직원 '외부 AI' 쓴다…내달 공식 도입", 2026.5.26; 디지털데일리, 2026.6.9; CIO Korea 보도. <a class="back" href="#r4">↩</a></li>
+      <li id="n5">에너지경제, "삼성전자, AI 에이전트 1만명 시대…남은 과제는", 2026.9.30; 뉴스웨이, 비즈워치, PRESS9 보도. <a class="back" href="#r5">↩</a></li>
+      <li id="n6">아이뉴스24, "삼성전자, AX팀 'AX/PI센터'로 격상…7월 미니 조직개편"; 코리아데일리, 2026.9.17(중앙일보 인용). 두 조직이 같은 조직인지는 공개 자료로 확인되지 않는다. <a class="back" href="#r6">↩</a></li>
+      <li id="n7">삼성전자 뉴스룸, "삼성전자, 경영혁신 지원할 차세대 'N-ERP' 시스템 도입"; 뉴스토마토 보도. <a class="back" href="#r7">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

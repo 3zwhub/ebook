@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>페이지를 옮겼습니다</title>
+<script>
+/* 예전 주소(/ebook/ch01.html 등)를 첫 번째 책 폴더로 넘겨 준다. */
+(function () {
+  var m = location.pathname.match(/^(.*?\/ebook)\/([^\/]+\.html)$/);
+  if (m && !/^(index|404)\.html$/.test(m[2])) location.replace(m[1] + '/ai-trend/' + m[2] + location.hash);
+})();
+</script>
+<style>body{font-family:'Noto Sans KR',sans-serif;max-width:32em;margin:15vh auto;padding:0 1em;color:#333;line-height:1.7}a{color:#1F3A5F}</style>
+</head>
+<body>
+<h1>페이지를 찾을 수 없습니다</h1>
+<p>전자책이 서재 구조로 바뀌면서 주소가 달라졌을 수 있습니다. <a href="/ebook/">서재로 가기</a></p>
+</body>
+</html>

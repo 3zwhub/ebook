@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4장 메모리·파운드리 경쟁사 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="4">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">4장 · 메모리·파운드리 경쟁사</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">2부 · 벤치마킹</div>
+    <div class="num">04</div>
+    <h1>메모리·파운드리<br>경쟁사</h1>
+    <p class="subtitle">마이크론, SK하이닉스, TSMC, 인텔은 무엇을 하고 있나</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>마이크론은 AI 투자 효과를 수율·생산량으로 계산해 공개했다. 업계에서 가장 '숫자로 말하는' 사례다.</li>
+      <li>SK하이닉스는 2030년 자율 팹이라는 목표를 걸고, 그룹 역량(SKT)과 직원 평가까지 묶었다.</li>
+      <li>TSMC는 팹 스케줄링과 결함 검사에 GPU 가속 AI를 넣고, 설계 생태계의 에이전트화를 주도한다.</li>
+      <li>네 회사의 공통점은 '하나의 목표 지표', '데이터 기반', '생태계 협력'이다.</li>
+    </ul>
+  </div>
+
+  <p>벤치마킹은 남의 성공을 베끼는 일이 아니다. 같은 문제를 다른 회사가 어떻게 정의하고 어떤 순서로 풀고 있는지를 보는 일이다. 이 장의 사례들은 대부분 회사 발표와 언론 보도에 기댄다. 성과 수치는 독립적으로 검증되지 않은 경우가 많으므로, 숫자 자체보다 <em>접근 방식</em>에 주목해 읽기를 권한다.</p>
+
+  <h2><span class="sec-no">4.1</span><span class="t">마이크론 — AI를 수율로 증명하다</span></h2>
+
+  <div class="stats">
+    <div class="stat"><b>10배 이상</b><span>2026 회계연도 사내 AI 투자 대비 효과. 대부분 수율·생산량 개선에서 발생(회사 주장)</span></div>
+    <div class="stat"><b>60만 개+</b><span>에이전트형 AI와 공장 시뮬레이션에 연결된 설비 센서 수</span></div>
+    <div class="stat"><b>95% · 3분의 2</b><span>생성형 AI를 쓰는 직원 비율 · 에이전트형 도구를 쓰는 직원 비율</span></div>
+    <div class="stat"><b>몇 배</b><span>2027 회계연도 AI 지출 증가 전망('multi-fold')</span></div>
+  </div>
+
+  <p>마이크론은 2026년 12월 실적 발표에서 이례적인 숫자를 내놓았다. 2026 회계연도에 사내 AI에 쓴 돈이 그 10배가 넘는 효과로 돌아왔고, 그 대부분이 제조 수율과 생산량 개선에서 나왔다는 것이다. 마크 머피 CFO가 직접 밝혔다. 방법은 60만 개가 넘는 설비 센서 데이터를 에이전트형 AI, 공장 시뮬레이션과 결합해 병목과 근본 원인을 며칠이 아니라 몇 분 만에 찾는 것이다.<sup class="fn"><a href="#n1" id="r1">1</a></sup></p>
+
+  <p>이 사례에서 배울 점은 세 가지다. 첫째, <strong>성과를 하나의 사업 지표로 말한다.</strong> '몇 개 과제를 했다'가 아니라 '수율과 생산량으로 얼마를 벌었다'다. 둘째, <strong>제조 데이터와 에이전트를 직접 잇는다.</strong> 사무 생산성보다 팹 데이터에서 가치를 먼저 찾았다. 셋째, <strong>전사 확산과 깊이를 함께 간다.</strong> 직원 95%가 생성형 AI를 쓰고 3분의 2가 에이전트형 도구를 쓴다. 다만 10배라는 수치의 계산 근거와 금액은 공개되지 않았다는 점을 기억해 둔다.</p>
+
+  <h2><span class="sec-no">4.2</span><span class="t">SK하이닉스 — 2030 자율 팹과 평가 연동</span></h2>
+
+  <p>SK하이닉스는 2026년 3월 엔비디아 GTC에서 2030년까지 '자율 팹(Autonomous Fab)'을 구축하겠다고 발표했다. 세 개의 기둥은 운영 AI, 피지컬 AI(로봇), 디지털 트윈이다.<sup class="fn"><a href="#n2" id="r2">2</a></sup> 실행에는 그룹 역량이 동원된다. SK텔레콤이 엔비디아 Omniverse로 SK하이닉스 팹의 디지털 트윈을 만들고 있고, 초기에는 RTX PRO 6000 Blackwell GPU 2,000장 이상으로 디지털 트윈과 사내 AI 에이전트를 돌린다. SKT의 '에이전틱 디지털 트윈 모델링'은 설비와 공간 구조 데이터를 에이전트가 자동으로 처리해 트윈을 만드는 기술이다.<sup class="fn"><a href="#n3" id="r3">3</a></sup></p>
+
+  <p>현장 적용도 시작됐다. 2026년 8월 보도에 따르면 SK하이닉스는 청주 후공정 라인에 AI 에이전트를 단계적으로 투입하고 있고, 설비 생산성과 AI의 신뢰성을 연말까지 평가한다. 설비 유지보수 에이전트는 개발·양산 환경에서 베타 사용 중이라는 보도도 있다.<sup class="fn"><a href="#n4" id="r4">4</a></sup></p>
+
+  <p>가장 눈에 띄는 것은 <strong>평가 체계와의 연결</strong>이다. 설비 인증 담당자의 성과지표(KPI)를 AI 소프트웨어의 검증·배치 성과와 연결하고, AI로 얻은 수율 개선도 평가에 반영한다는 보도가 나왔다. 회사가 공식 확인한 내용은 아니며 구체적인 개선 폭도 공개되지 않았다.<sup class="fn"><a href="#n5" id="r5">5</a></sup> 그래도 메시지는 분명하다. AI 도입을 IT 과제가 아니라 <em>현업의 성과</em>로 만들겠다는 것이다.</p>
+
+  <aside class="box case">
+    <span class="label">같은 그룹의 실험</span>
+    <h4>에이전트에게 사번을 주다 — SKT 'AX 혁신 2.0'</h4>
+    <p>SK텔레콤은 2026년 6월부터 AI 에이전트에 사번, 소속, 직무, 권한을 부여하고 사람 직원과 비슷한 절차로 관리하는 'AX 혁신 2.0'을 시행하고 있다.<sup class="fn"><a href="#n6" id="r6">6</a></sup> 에이전트를 '도구'가 아니라 '구성원'으로 다루면 누가 어떤 권한으로 무엇을 했는지 추적하기 쉬워지고, 조직도 안에서 사람과 에이전트의 역할 분담을 설계할 수 있다. 11장의 에이전트 거버넌스에서 다시 다룬다.</p>
+  </aside>
+
+  <h2><span class="sec-no">4.3</span><span class="t">TSMC — 팹 운영의 가속화와 생태계 허브</span></h2>
+
+  <p>TSMC는 2026년 6월 엔비디아와 함께 노광, 공정 시뮬레이션, 공정 제어, 팹 운영 전반에 GPU 가속 라이브러리와 AI 모델을 쓰고 있다고 발표했다. 구체적으로는 세 가지다. 엔비디아 H200 GPU로 <strong>팹 스케줄링</strong>을 가속해 복잡한 생산 제약을 관리하고 제조 경로를 단순화했다. 비전 AI 플랫폼으로 <strong>자동 결함 검사</strong>를 개선했다. 그리고 Omniverse로 'FabTwin'이라는 가상 환경을 만들어 팹 배치와 제조 흐름을 실제 구축 전에 시뮬레이션하고 있다.<sup class="fn"><a href="#n7" id="r7">7</a></sup> 생산성 개선 폭은 공개되지 않았다.</p>
+
+  <p>TSMC의 또 다른 축은 <strong>생태계</strong>다. 2026년 9월 TSMC 개방형 혁신 플랫폼(OIP) 포럼에서 Synopsys, Cadence, Siemens가 일제히 TSMC와 함께 개발한 AI 에이전트와 에이전트형 설계 흐름을 발표했다.<sup class="fn"><a href="#n8" id="r8">8</a></sup> 파운드리 고객이 쓰는 설계 도구의 에이전트화를 TSMC 공정 기준으로 먼저 맞춰 두는 것이다. 고객 입장에서는 TSMC 공정을 쓸 때 에이전트가 더 잘 작동하는 셈이고, 이는 파운드리 경쟁에서 새로운 '잠금 효과'가 될 수 있다.</p>
+
+  <h2><span class="sec-no">4.4</span><span class="t">인텔 — 전사 에이전트 허브</span></h2>
+
+  <p>인텔은 2026년 Google Cloud와의 협력을 넓혀 전 세계 임직원에게 Gemini Enterprise를 배포하고, 이를 에이전트를 만들고 배포하는 '중앙 허브'로 삼겠다고 밝혔다.<sup class="fn"><a href="#n9" id="r9">9</a></sup> 제조 AI에서는 2021년부터 웨이퍼 불량 패턴을 AI로 분류해 수율 램프를 앞당긴 사례가 알려져 있지만, 2026년의 수율 성과는 공개되지 않았다. 인텔 사례의 시사점은 <strong>플랫폼 단일화</strong>다. 부서마다 다른 도구로 에이전트를 만들기보다, 하나의 허브에서 만들고 공유하고 관리하는 방식을 택했다.</p>
+
+  <h2><span class="sec-no">4.5</span><span class="t">비교와 시사점</span></h2>
+
+  <figure>
+    <div class="table-title">표 4-1. 경쟁사 AX 접근 비교</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th></th><th>마이크론</th><th>SK하이닉스</th><th>TSMC</th><th>인텔</th></tr></thead>
+      <tbody>
+        <tr><td>대표 목표</td><td>수율·생산량</td><td>2030 자율 팹</td><td>팹 생산성·설계 생태계</td><td>전사 에이전트 확산</td></tr>
+        <tr><td>핵심 수단</td><td>센서 데이터+에이전트+시뮬레이션</td><td>디지털 트윈+피지컬 AI+운영 AI</td><td>GPU 스케줄링, 비전 검사, FabTwin</td><td>Gemini Enterprise 허브</td></tr>
+        <tr><td>성과 공개</td><td class="top">투자 대비 10배+</td><td>미공개(평가 중)</td><td>미공개</td><td>미공개</td></tr>
+        <tr><td>조직 장치</td><td>전사 사용률 관리</td><td>KPI 연동(보도)</td><td>OIP 생태계</td><td>CIO 주도 단일 플랫폼</td></tr>
+        <tr><td>외부 협력</td><td>비공개</td><td>SKT, 엔비디아</td><td>엔비디아, EDA 3사</td><td>Google Cloud</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>회사 발표와 언론 보도를 바탕으로 정리. 성과 수치는 회사 주장이다.</figcaption>
+  </figure>
+
+  <p>네 회사의 접근은 다르지만 공통점이 있다. 첫째, <strong>하나의 목표 지표</strong>를 내건다. 수율, 자율 팹, 생산성처럼 회사 전체가 기억할 수 있는 목표다. 둘째, <strong>제조 데이터를 에이전트의 연료로</strong> 쓴다. 사무 자동화보다 팹 데이터에서 큰 가치를 찾는다. 셋째, <strong>혼자 하지 않는다.</strong> 엔비디아, 클라우드 기업, EDA 업체, 그룹 계열사와 함께 기반을 만든다.</p>
+
+  <p>DS부문에 주는 시사점은 분명하다. 인프라와 협력 관계는 이미 경쟁사 못지않다. 부족한 것은 <em>한 문장으로 말할 수 있는 목표</em>와 <em>숫자로 공개할 수 있는 성과</em>, 그리고 <em>현업 평가와의 연결</em>이다.</p>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>마이크론: 60만 센서와 에이전트로 근본 원인 분석을 분 단위로 줄였고, AI 투자 대비 10배 효과를 주장한다.</li>
+      <li>SK하이닉스: 2030 자율 팹을 목표로 SKT 디지털 트윈과 후공정 에이전트를 시험하고, AI 성과를 평가에 연결한다는 보도가 있다.</li>
+      <li>TSMC: GPU 스케줄링·비전 검사·FabTwin으로 팹을 가속하고, EDA 3사의 에이전트를 자사 공정에 먼저 맞춘다.</li>
+      <li>인텔: 하나의 에이전트 허브로 전사 확산을 관리한다.</li>
+      <li>공통점은 하나의 목표 지표, 제조 데이터 중심, 생태계 협력이다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>우리가 1년 뒤 마이크론처럼 하나의 숫자로 AI 성과를 발표한다면, 그 숫자는 무엇이어야 하는가?</li>
+      <li>TSMC가 EDA 에이전트를 자사 공정에 먼저 맞추는 흐름에 파운드리 사업은 어떻게 대응해야 하는가?</li>
+      <li>AI 성과를 현업 평가에 연결할 때 생길 수 있는 부작용(숫자 맞추기, 무리한 적용)은 어떻게 막을까?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">마이크론 2027 회계연도 1분기 실적 발표(2026.12) 관련 TokenPost, Crypto Briefing, Longbridge, TipRanks 보도. 10배 수치와 사용률은 회사 주장이며 금액 근거는 비공개. <a class="back" href="#r1">↩</a></li>
+      <li id="n2">아시아경제 영문판, "SK Hynix to Build 'Autonomous Fab' by 2030... Creating an 'AI Brain' on Nvidia Platform", 2026.3.18; Cleanroom Technology 보도. <a class="back" href="#r2">↩</a></li>
+      <li id="n3">SK텔레콤 뉴스룸; IEEE ComSoc Techblog, "SK Telecom applies digital twins to SK Hynix semiconductor fabs using NVIDIA Omniverse libraries", 2026.6.1; R&amp;D World 보도. <a class="back" href="#r3">↩</a></li>
+      <li id="n4">TrendForce, 2026.8.13(디일렉 인용); Xenospectrum 분석. <a class="back" href="#r4">↩</a></li>
+      <li id="n5">remio, "Samsung and SK hynix put AI into the KPI" 등 2차 보도. 회사 공식 확인 없음. <a class="back" href="#r5">↩</a></li>
+      <li id="n6">비즈워치, "'AI는 도구 아닌 직원'…SKT, 'AX 혁신 2.0' 시행", 2026.6.16. <a class="back" href="#r6">↩</a></li>
+      <li id="n7">NVIDIA, "NVIDIA and TSMC Bring AI Into Fabs to Advance Semiconductor Design and Manufacturing", 2026.6.1; eeNews Europe 보도. TSMC 자체 문서는 확인하지 못했다. <a class="back" href="#r7">↩</a></li>
+      <li id="n8">Techwire Asia, "What is agentic AI chip design, and why are TSMC's partners building it?", 2026.9; Tom's Hardware. <a class="back" href="#r8">↩</a></li>
+      <li id="n9">Intel, 2026년 2분기 실적 8-K(SEC); Lead with AI, "Intel AI Strategy: From Pilots to One Agent Hub for Everyone"(2차 분석). <a class="back" href="#r9">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9장 가치사슬별 AX 과제 지도 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="9">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">9장 · 가치사슬별 AX 과제 지도</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">3부 · 전략</div>
+    <div class="num">09</div>
+    <h1>가치사슬별<br>AX 과제 지도</h1>
+    <p class="subtitle">어디서부터 시작할 것인가</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>DS부문의 가치사슬 일곱 영역에서 AX 과제 후보를 뽑아 지도로 그린다.</li>
+      <li>'사업 지표 영향'과 '실행 용이성' 두 축으로 우선순위를 정한다.</li>
+      <li>먼저 증명할 등대 과제 10개를 제안한다.</li>
+    </ul>
+  </div>
+
+  <p>과제 후보는 끝없이 나온다. 문제는 무엇을 먼저 하느냐다. 이 장의 원칙은 단순하다. <strong>사업 지표에 직접 닿고, 데이터가 이미 있고, 실패해도 되돌릴 수 있는 것</strong>부터 한다. 그리고 첫 과제는 반드시 다음 과제가 재사용할 수 있는 부품(데이터 연결, 평가 기준, 에이전트 템플릿)을 남겨야 한다.</p>
+
+  <h2><span class="sec-no">9.1</span><span class="t">가치사슬 지도</span></h2>
+
+  <figure>
+    <div class="table-title">표 9-1. 영역별 AX 과제 후보 (제안)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>영역</th><th>과제 후보</th><th>연결 지표</th><th>목표 수준</th></tr></thead>
+      <tbody>
+        <tr><td><b>설계</b><small>메모리·LSI·파운드리</small></td><td>사양서→설계 요구사항 정리, RTL·테스트벤치 생성, 검증 환경 자동 구축, 회귀 검증 분석, 아날로그 회로 반복 최적화, 설계 규칙 위반 해석</td><td>개발 TAT, 첫 실리콘 성공률</td><td>L3</td></tr>
+        <tr><td><b>공정개발</b></td><td>실험 계획(DoE) 설계, 계측 결과 분석, 레시피 후보 탐색(물리 기반 AI와 결합), 논문·특허·과거 실험 탐색</td><td>공정 개발 기간, 실험 횟수</td><td>L2→L3</td></tr>
+        <tr><td><b>제조</b></td><td>수율 이상 감지·근본 원인 분석, 설비 예방보전 계획, 디스패칭·스케줄링, 결함 이미지 분류, 교대 인수인계 요약</td><td>수율, 가동률, 이상 대응 시간</td><td>L3(트윈 검증 범위 L4)</td></tr>
+        <tr><td><b>테스트·패키징</b></td><td>테스트 프로그램 작성·디버깅, 불량 빈(bin) 분석, HBM 적층 공정 이상 분석</td><td>테스트 시간, 패키지 수율</td><td>L3</td></tr>
+        <tr><td><b>품질·고객</b></td><td>고객 불량(8D) 보고서 초안, 근거 데이터 자동 수집, 고객 인증 문서 대응, 고객 문의 응답</td><td>8D 처리 기간, 재발률</td><td>L2</td></tr>
+        <tr><td><b>SCM·영업</b></td><td>수요 신호 통합, S&amp;OP 시나리오 생성, 자재·수출 규제 리스크 감시, 고객별 제안서·계약 검토</td><td>S&amp;OP 주기, 재고 일수, 납기 준수</td><td>L2→L3</td></tr>
+        <tr><td><b>경영지원</b></td><td>결산 대사·주석 작성, 구매 계약·협력사 리스크, 채용·교육, 특허 분석, IT 운영과 사내 개발</td><td>결산 일수, 수작업 비율</td><td>L3</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>목표 수준은 3장 표 3-2의 자율 수준. 고객에게 나가는 산출물은 사람 승인을 유지한다.</figcaption>
+  </figure>
+
+  <h2><span class="sec-no">9.2</span><span class="t">우선순위 매트릭스</span></h2>
+
+  <div class="matrix" aria-label="우선순위 매트릭스">
+    <div><b>전략 투자</b>가치 높음 · 실행 어려움<br>설비 예방보전+로봇, 공정 레시피 탐색, S&amp;OP 시나리오, 트윈 기반 자율 조치</div>
+    <div class="hot"><b>즉시 착수</b>가치 높음 · 실행 쉬움<br>수율 원인 분석, 검증 환경 구축, 테스트 프로그램 코딩, 8D 보고서 초안, 결산 대사</div>
+    <div><b>보류·재검토</b>가치 낮음 · 실행 어려움<br>범용 대화형 비서의 대규모 맞춤 개발, 부서별 독자 챗봇</div>
+    <div><b>빠른 확산</b>가치 낮음 · 실행 쉬움<br>사내 문서 검색, 회의록, 번역, 보고서 서식 정리 (플랫폼 기본 기능으로 제공)</div>
+  </div>
+  <p class="matrix-axis">↑ 사업 지표 영향 · 실행 용이성 →</p>
+
+  <p>'실행 용이성'은 세 가지로 판단한다. 데이터가 이미 디지털로 쌓여 있는가, 결과를 자동으로 검증할 수 있는가, 실패해도 되돌릴 수 있는가. 코딩과 검증이 가장 쉬운 이유는 세 가지를 모두 만족하기 때문이다. 수율 원인 분석은 데이터가 풍부하고, 에이전트가 <em>제안</em>만 하고 조치는 사람이 하면 되돌릴 위험이 없다. 반면 설비 파라미터를 직접 바꾸는 자율 조치는 가치가 크지만 디지털 트윈의 정확도가 확보될 때까지 기다려야 한다.</p>
+
+  <p>'빠른 확산' 영역의 과제는 과제로 관리하지 않는다. 문서 검색이나 회의록 같은 기능은 공통 플랫폼의 기본 기능으로 모두에게 열어 주고, 개별 부서가 따로 만들지 않게 한다.</p>
+
+  <h2><span class="sec-no">9.3</span><span class="t">등대 과제 10개</span></h2>
+
+  <figure>
+    <div class="table-title">표 9-2. 등대 과제 (제안)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>#</th><th>과제</th><th>영역</th><th>성공 판정 지표</th><th>참고 사례</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>수율 이상 근본 원인 분석 에이전트</td><td>제조</td><td>원인 후보 도출 시간, 적중률</td><td>마이크론</td></tr>
+        <tr><td>2</td><td>설비 예방보전 계획 에이전트(+PM 로봇 연계)</td><td>제조</td><td>계획 외 정지 시간</td><td>DS AX/PI팀, SK하이닉스</td></tr>
+        <tr><td>3</td><td>검증 환경 자동 구축·회귀 검증 에이전트</td><td>설계</td><td>검증 준비 기간, 커버리지</td><td>DS SoC 검증, Synopsys</td></tr>
+        <tr><td>4</td><td>아날로그 회로 반복 최적화 에이전트</td><td>설계</td><td>설계 반복 횟수·기간</td><td>DS GTC 발표</td></tr>
+        <tr><td>5</td><td>공정 실험 설계·결과 분석 에이전트</td><td>공정개발</td><td>실험 횟수, 개발 기간</td><td>맥킨지 산업 사례</td></tr>
+        <tr><td>6</td><td>테스트 프로그램·레시피 스크립트 코딩 에이전트</td><td>테스트</td><td>작성·디버깅 기간</td><td>DS 코딩 에이전트 1만 명</td></tr>
+        <tr><td>7</td><td>고객 품질 8D 보고서 에이전트</td><td>품질</td><td>8D 처리 기간</td><td>—</td></tr>
+        <tr><td>8</td><td>맞춤형 HBM 고객 사양·인증 문서 에이전트</td><td>영업·품질</td><td>사양 협의 회차, 응답 기간</td><td>—</td></tr>
+        <tr><td>9</td><td>S&amp;OP 수요 신호 통합·시나리오 에이전트</td><td>SCM</td><td>계획 주기, 예측 오차</td><td>SAP·Celonis</td></tr>
+        <tr><td>10</td><td>월 결산 대사·주석 에이전트</td><td>재무</td><td>결산 일수</td><td>SAP 결산 어시스턴트</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </figure>
+
+  <h3>등대 과제의 조건</h3>
+  <ul>
+    <li><strong>기준선을 먼저 잰다.</strong> 착수 전 현재 지표를 측정하지 않은 과제는 시작하지 않는다.</li>
+    <li><strong>앞뒤 조직이 함께한다.</strong> 수율 원인 분석이라면 제조, 공정개발, 품질, 설비가 처음부터 참여한다.</li>
+    <li><strong>12주 안에 첫 결과를 낸다.</strong> 길어지면 범위를 줄인다.</li>
+    <li><strong>재사용 부품을 남긴다.</strong> 데이터 연결(MCP 서버), 평가 데이터셋, 에이전트 템플릿을 플랫폼에 등록한다.</li>
+    <li><strong>결과를 공개한다.</strong> 성공과 실패를 모두 사내에 공유해 다음 과제의 학습 비용을 줄인다.</li>
+  </ul>
+
+  <aside class="box">
+    <span class="label">확산의 공식</span>
+    <h4>등대 하나가 열 개의 과제가 되려면</h4>
+    <p>수율 원인 분석 에이전트가 성공했다고 하자. 이때 남는 것은 MES·계측·설비 데이터에 접근하는 연결, '좋은 원인 분석'을 판정하는 평가 데이터셋, 원인 후보를 근거와 함께 제시하는 에이전트 구조다. 이 부품들을 그대로 쓰면 패키지 수율 분석, 테스트 불량 분석, 고객 불량 원인 분석으로 몇 주 만에 넓힐 수 있다. 등대 과제의 진짜 산출물은 <strong>성과 숫자와 재사용 부품</strong> 두 가지다.</p>
+  </aside>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>설계, 공정개발, 제조, 테스트·패키징, 품질·고객, SCM·영업, 경영지원 일곱 영역에서 과제를 뽑는다.</li>
+      <li>사업 지표 영향과 실행 용이성(데이터, 자동 검증, 되돌림)으로 우선순위를 정한다.</li>
+      <li>등대 과제 10개 가운데 6개를 제조·설계·공정개발·테스트에 배치한다.</li>
+      <li>등대 과제는 기준선 측정, 앞뒤 조직 참여, 12주 첫 결과, 재사용 부품, 결과 공개를 조건으로 한다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>등대 과제 10개 가운데 우리 조직이 가장 빨리 기준선을 잴 수 있는 것은 무엇인가?</li>
+      <li>우리 부서가 이미 만든 AI 도구 가운데 공통 플랫폼으로 옮겨야 할 것은 무엇인가?</li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

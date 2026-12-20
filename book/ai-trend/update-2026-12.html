@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업데이트 2026년 11~12월, 무엇이 달라졌나 — AI, 일의 문법을 바꾸다</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body data-chapter="update-2612">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">업데이트 · 2026년 11~12월, 무엇이 달라졌나</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+
+  <header class="chapter-head">
+    <div class="part">들어가며 · 증보</div>
+    <div class="num">+</div>
+    <h1>2026년 11~12월,<br>무엇이 달라졌나</h1>
+    <p class="subtitle">초판 이후 두 달의 변화를 한자리에 (2026년 12월 20일 기준)</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>초판(2026년 10월 기준)이 나온 뒤 두 달 동안 세 프런티어 회사가 모두 한 차례 이상 모델을 바꿨다. 출시 주기는 이제 몇 달이 아니라 <strong>3~4주</strong>다.</li>
+      <li>성능 경쟁의 초점이 '최고 점수'에서 <strong>작업당 비용</strong>과 <strong>끝까지 일하는 능력</strong>으로 옮겨 갔다.</li>
+      <li>반도체 쪽에서는 엔비디아 Vera Rubin이 출하를 시작했고, 한국 메모리 업체의 HBM4 실적이 숫자로 나타났다.</li>
+      <li>규제는 EU의 추가 의무 시행과 미국 주 정부들의 소송으로 새 국면에 들어섰다.</li>
+    </ul>
+  </div>
+
+  <p>이 책은 2026년 10월을 기준으로 썼다. 머리말에서 말했듯 1부의 내용이 가장 빨리 낡는다. 실제로 두 달 만에 2장의 모델 비교표에 있던 거의 모든 칸이 바뀌었다. 본문을 다시 쓰는 대신 이 장에 변화를 모으고, 관련된 장의 첫머리에는 이 장을 가리키는 <em>업데이트</em> 상자를 달았다. 2부의 원리와 4부의 실행 원칙은 그대로 유효하다. 바뀐 것은 이름과 숫자이고, 방향은 오히려 더 뚜렷해졌다.</p>
+
+  <!-- ============================================ -->
+  <h2><span class="sec-no">+.1</span><span class="t">프런티어 3강: 한 달에 한 번씩 바뀌는 1위</span></h2>
+
+  <ol class="timeline wide" aria-label="2026년 11~12월 주요 모델 출시">
+    <li><span class="d">10.28</span><span class="co">Google</span><span class="m">Gemini 4 Carbon 발표(11.10 정식 출시). 깊은 추론용</span></li>
+    <li><span class="d">11.9</span><span class="co">Anthropic</span><span class="m">Claude Fable 5.2(일반), Mythos 5.2(검증된 기관 한정)</span></li>
+    <li><span class="d">11.12</span><span class="co">Google</span><span class="m">Gemini 4 Hydrogen. 빠른 실행용, Gemini 3.8 Flash 대체</span></li>
+    <li><span class="d">11.17</span><span class="co">OpenAI</span><span class="m">GPT-6.2 Astra·Sol. API 가격 인하</span></li>
+    <li><span class="d">12.2</span><span class="co">Google</span><span class="m">Gemini 4 Live, Live Translate. 첫 음성 응답 0.39초</span></li>
+    <li><span class="d">12.8</span><span class="co">Google</span><span class="m">Nano Banana 3(이미지). 레이어 분리, 8K 업스케일</span></li>
+    <li><span class="d">12.11</span><span class="co">OpenAI</span><span class="m">GPT-6.3 Astra. 음성·영상 직접 이해, 지속 실행 모드</span></li>
+  </ol>
+
+  <h3>Anthropic — Fable 5.2와 Mythos 5.2</h3>
+  <p>Anthropic은 11월 9일 Fable 5.2와 Mythos 5.2를 함께 내놓았다. 두 모델은 같은 바탕 모델을 쓰고 접근 범위만 다르다. Fable 5.2는 누구나 쓸 수 있고, Mythos 5.2는 보안 기관 등 검증을 거친 조직에만 열린다(2장의 Mythos 구조와 같다). 회사 발표에 따르면 코딩 벤치마크 FrontierCode 2.0에서 Fable 5.2는 49.1%로 Opus 5.5(45.5%)와 GPT-6 Astra(42.8%)를 앞섰고, 응답 속도는 5.1보다 최대 30% 빨라졌다. 가격은 입력 8달러, 출력 40달러다.<sup class="fn"><a href="#n1" id="r1">1</a></sup> 발표 당시 이 수치들은 독립 기관의 검증을 거치지 않았다는 점을 함께 적어 둔다.</p>
+
+  <h3>OpenAI — 4주 만에 다시 낸 플래그십</h3>
+  <p>OpenAI는 11월 17일 GPT-6.2 Astra와 Sol을 내놓았다. Astra의 API 가격을 20% 내려 Fable 5.2와 같은 입력 8달러, 출력 40달러에 맞췄고, Sol은 2달러·10달러를 유지했다.<sup class="fn"><a href="#n2" id="r2">2</a></sup> 독립 평가 기관 Epoch AI의 종합 능력 지수(ECI)에서 GPT-6.2 Astra는 174점으로 Fable 5.2와 동점이었다. 그러나 사용자 반응은 미지근했고, 일부 코딩 지표는 오히려 뒷걸음질쳤다.</p>
+  <p>OpenAI는 불과 3주 남짓 뒤인 12월 11일 GPT-6.3 Astra를 내놓았다. 샘 올트먼 CEO는 "지난 모델은 용서해 달라"는 말로 이전 버전의 부진을 인정했다. GPT-6.3 Astra는 녹취록이나 정지 화면을 거치지 않고 <strong>음성과 영상을 직접 이해</strong>하는 첫 Astra 모델이고, 기한을 정해 주면 일이 끝날 때까지 멈추지 않고 작업하는 <strong>지속 실행(persistent) 모드</strong>를 갖췄다. 독립 평가 기관 Artificial Analysis의 지능 지수에서는 Fable 5.2에 1점 뒤진 2위였지만, 작업당 비용은 약 4분의 1 수준으로 평가됐다.<sup class="fn"><a href="#n3" id="r3">3</a></sup></p>
+
+  <h3>Google — Gemini 4 제품군의 완성</h3>
+  <p>9월 말 사이버보안 파트너에게 먼저 공개된 Gemini 4 Argon에 이어, Google은 두 갈래의 모델을 추가했다. 깊은 추론을 맡는 <strong>Gemini 4 Carbon</strong>(11월 10일 정식 출시)과 일상적인 코딩·에이전트 작업을 빠르게 처리하는 <strong>Gemini 4 Hydrogen</strong>(11월 12일)이다. Hydrogen은 Carbon을 바탕으로 만든 모델로, Gemini 앱과 검색, API 전 등급에 동시에 들어갔다. 개발 도구 Antigravity에는 한 작업 안에서 두 모델을 나눠 쓰는 'Orchestrator'가 붙었다.<sup class="fn"><a href="#n4" id="r4">4</a></sup> 12월 2일에는 실시간 음성 모델 Gemini 4 Live가 나왔다. Google은 첫 음성 응답까지 0.39초로 전작보다 세 배 이상 빠르다고 밝혔다.<sup class="fn"><a href="#n5" id="r5">5</a></sup> 12월 18일에는 Hydrogen의 후속인 'Gemini Helium'이 API에 풀렸다는 보도가 있었으나, 이 원고를 마감할 때까지 Google의 공식 발표문은 확인하지 못했다.</p>
+
+  <figure>
+    <div class="table-title">표 +-1. 2026년 12월 20일 현재 3사의 주력 라인업 (2장 표 2-1 갱신)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>회사</th><th>최상위(어려운 일)</th><th>주력(매일 쓰는 일)</th><th>API 가격(입력/출력, 100만 토큰)</th></tr></thead>
+      <tbody>
+        <tr><td>OpenAI</td><td>GPT-6.3 Astra</td><td>GPT-6.2 Sol</td><td>Astra 8/40달러 · Sol 2/10달러</td></tr>
+        <tr><td>Anthropic</td><td>Claude Fable 5.2<small>Mythos 5.2는 검증 기관 한정</small></td><td>Claude Opus 5.5 · Sonnet 5.5</td><td>Fable 8/40달러</td></tr>
+        <tr><td>Google</td><td>Gemini 4 Argon · Carbon</td><td>Gemini 4 Hydrogen</td><td class="muted">등급·지역별 상이</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>가격은 각 사 발표 기준의 정가다. 캐시 할인, 빠른 모드(Fable 5.2는 두 배) 등은 제외했다.</figcaption>
+  </figure>
+
+  <aside class="box">
+    <span class="label">읽는 법</span>
+    <h4>'누가 1등인가'보다 '작업 하나에 얼마인가'</h4>
+    <p>두 달 사이 1위는 Fable 5.2 → GPT-6.2 Astra(동점) → 다시 Fable 5.2(GPT-6.3 Astra와 1점 차)로 오갔다. 이 정도 차이는 업무 현장에서 거의 느껴지지 않는다. 오히려 크게 벌어진 것은 <strong>같은 일을 끝내는 데 드는 비용</strong>이다. 토큰 단가는 같아도 모델마다 생각하는 길이와 시행착오 횟수가 달라 작업당 비용은 몇 배씩 차이가 난다. 2장 2.5절에서 강조한 '작업당 비용' 관점이 이제 모델 선택의 첫 기준이 됐다.</p>
+  </aside>
+
+  <!-- ============================================ -->
+  <h2><span class="sec-no">+.2</span><span class="t">오픈 웨이트와 한국 모델</span></h2>
+
+  <p>오픈 웨이트 진영에서는 중국 업체들의 행보가 이어졌다. 알리바바는 11월 최상위 모델 Qwen4-Max를 API로만 내놓은 뒤, 12월 초 Qwen4 세대의 첫 공개 모델인 Qwen4-35B-A3B를 아파치 2.0 라이선스로 풀었다. 전체 350억 개 매개변수 중 30억 개만 켜서 쓰는 구조여서 사내 서버나 고성능 노트북에서도 돌릴 수 있다. DeepSeek은 12월 14일 V4.1-Flash의 새 체크포인트를 MIT 라이선스로 공개했다.<sup class="fn"><a href="#n6" id="r6">6</a></sup> 3장에서 짚은 흐름, 즉 최상위 모델은 닫고 실용급 모델은 여는 '이중 전략'이 중국 업체들 사이에서 굳어지고 있다.</p>
+
+  <p>한국의 '독자 AI 파운데이션 모델' 사업은 8월 2차 평가에서 SK텔레콤, LG AI연구원, 업스테이지 세 팀으로 좁혀졌다. 최종 두 팀을 가리는 3차 평가 결과는 12월 20일 현재 아직 발표되지 않았다. 연말 발표와 내년 초 발표를 두고 보도가 엇갈린다.<sup class="fn"><a href="#n7" id="r7">7</a></sup></p>
+
+  <!-- ============================================ -->
+  <h2><span class="sec-no">+.3</span><span class="t">멀티모달: 고치는 이미지, 듣고 보는 모델</span></h2>
+
+  <p>5장에서 이미지 생성의 중심이 '만들기'에서 '고치기'로 옮겨 가고 있다고 썼다. 12월 8일 나온 Google의 Nano Banana 3가 이 흐름을 한 걸음 더 밀었다. 이미지 속 물체 하나를 골라 나머지는 그대로 둔 채 고치고, 배경·물체·그래픽·글자를 서로 다른 <strong>레이어</strong>로 나눠 준다. API로는 글자를 편집할 수 있는 레이어형 SVG 파일까지 받을 수 있다. 모든 결과물에는 Google의 보이지 않는 워터마크 SynthID와 C2PA 출처 정보가 함께 들어간다.<sup class="fn"><a href="#n8" id="r8">8</a></sup> 디자이너가 쓰는 편집 도구의 작업 방식에 AI가 직접 맞춰 들어오기 시작한 것이다.</p>
+
+  <p>또 하나의 변화는 플래그십 모델이 직접 '듣고 보는' 것이다. 앞서 말한 GPT-6.3 Astra는 회의 녹음이나 공정 영상을 글로 옮기지 않고 그대로 분석한다. 텍스트로 바꾸는 과정에서 사라지던 말투, 소리, 움직임 같은 정보를 다룰 수 있게 된 것이다. 공장 설비의 이상음이나 작업 영상을 분석하는 제조 현장 활용(14장)이 한층 가까워졌다.</p>
+
+  <!-- ============================================ -->
+  <h2><span class="sec-no">+.4</span><span class="t">보안: 능력이 커질수록 문은 좁아진다</span></h2>
+
+  <p>두 달 동안 가장 일관된 흐름은 사이버보안이었다. OpenAI는 11월 초 취약점 탐색 전용 모델 GPT-6 Cyber를 승인된 일부 고객에게만 내놓았다. Anthropic은 Mythos 5.2가 이전 최상위 모델보다 알려진 취약점을 10% 이상 더 찾아냈다고 밝히면서도 접근은 여전히 검증된 기관으로 제한했다. OpenAI 역시 GPT-6.3 Astra가 취약점을 실제 공격 코드로 바꾸는 능력이 좋아졌다는 이유로 위험도가 높은 보안 요청에 대한 기본 제한을 강화했다.<sup class="fn"><a href="#n9" id="r9">9</a></sup> 10장과 15장에서 다룬 '능력이 위험해질수록 접근을 단계별로 나눈다'는 원칙이 업계 표준 관행이 되었다.</p>
+
+  <!-- ============================================ -->
+  <h2><span class="sec-no">+.5</span><span class="t">연산과 반도체: 숫자로 나타난 슈퍼사이클</span></h2>
+
+  <div class="stats">
+    <div class="stat"><b>1,158억 달러</b><span>엔비디아 2027 회계연도 3분기(~2026.10.25) 매출. 1년 전보다 103% 증가. 데이터센터가 1,076억 달러<sup class="fn"><a href="#n10" id="r10">10</a></sup></span></div>
+    <div class="stat"><b>106.5조 원</b><span>삼성전자 DS부문 2026년 3분기 영업이익. 매출 147.1조 원. HBM4 판매 확대가 주도<sup class="fn"><a href="#n11" id="r11">11</a></sup></span></div>
+  </div>
+
+  <p>엔비디아는 11월 실적 발표에서 차세대 플랫폼 Vera Rubin NVL72의 출하가 시작됐다고 밝혔다. 4분기 매출 전망은 1,300억 달러다. 눈여겨볼 대목은 고객 구성이다. 데이터센터 매출 가운데 대형 클라우드 기업 몫이 601억 달러였고, AI 전문 클라우드·산업·기업 고객 몫은 475억 달러로 더 빠르게(전년 대비 195%) 늘었다. AI 수요가 빅테크 몇 곳에서 산업 전반으로 퍼지고 있다는 신호다. 반면 중국 데이터센터 매출은 4분기 전망에서 0으로 잡았다.<sup class="fn"><a href="#n10" id="r10b">10</a></sup></p>
+
+  <p>11장에서 다룬 HBM 경쟁은 실적으로 확인됐다. 젠슨 황 엔비디아 CEO는 삼성전자, SK하이닉스, 마이크론 세 곳 모두 Rubin용 HBM4 공급 인증을 받았다고 밝혔다. 공급 비중은 SK하이닉스가 60~70%, 삼성전자가 25~30%라는 시장 추정이 나온다.<sup class="fn"><a href="#n12" id="r12">12</a></sup> 2월 세계 최초로 HBM4 양산 출하를 시작한 삼성전자는 3분기 DS부문에서만 100조 원이 넘는 분기 영업이익을 냈다. 다만 엔비디아가 Rubin GPU당 HBM4 대역폭 사양을 약 13% 낮췄다는 보도도 있어, 12단 이상 고적층 제품의 발열과 수율이 여전히 업계 공통의 숙제임을 보여 준다.<sup class="fn"><a href="#n13" id="r13">13</a></sup></p>
+
+  <p>AI를 <em>쓰는</em> 쪽의 성과 숫자도 나왔다. 마이크론은 12월 실적 발표에서 2026 회계연도에 사내 AI 투자가 비용의 10배 넘는 효과를 냈다고 밝혔다. 효과의 대부분은 수율과 생산량 개선에서 나왔고, 60만 개가 넘는 설비 센서 데이터를 에이전트형 AI와 공장 시뮬레이션에 연결해 병목과 근본 원인을 며칠이 아니라 몇 분 만에 찾는다고 설명했다. 다만 계산의 근거가 된 금액은 공개하지 않았다.<sup class="fn"><a href="#n14" id="r14">14</a></sup> 반도체 회사가 AI 투자 효과를 이렇게 구체적으로 밝힌 것은 드문 일이다.</p>
+
+  <!-- ============================================ -->
+  <h2><span class="sec-no">+.6</span><span class="t">규제: 시행의 계절, 소송의 계절</span></h2>
+
+  <p><strong>EU.</strong> 7월 디지털 옴니버스 개정으로 고위험 AI 의무가 늦춰졌지만(15장), 다른 조항들은 예정대로 돌아간다. 12월 2일부터 AI법의 금지 행위 두 가지가 새로 적용됐고, 8월 이전에 이미 EU 시장에 나와 있던 생성형 AI도 이날까지 AI가 만든 콘텐츠에 기계가 읽을 수 있는 표시를 달아야 했다. 12월 중순까지 AI법 위반으로 과징금이 부과된 사례는 아직 없는 것으로 알려졌다.<sup class="fn"><a href="#n15" id="r15">15</a></sup></p>
+
+  <p><strong>미국.</strong> 연방 차원의 일괄 규제(주법 선점) 논의는 여전히 법안 초안 단계다. 그 사이 주 정부들이 직접 나섰다. 12월 16일 로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 4개 주가 OpenAI, Anthropic, Google, Meta 등 미국 기업과 DeepSeek, 알리바바 등 중국 기업을 상대로 연방 법원에 소송을 냈다. 독립된 제3자가 안전하다고 평가하기 전까지 '고위험' 첨단 AI 모델의 개발과 출시를 멈춰 달라는 요구다.<sup class="fn"><a href="#n16" id="r16">16</a></sup> 소송의 결과와 별개로, 미국에서도 AI 안전 문제가 입법을 기다리지 않고 법정으로 가기 시작했다는 점이 중요하다.</p>
+
+  <p><strong>한국.</strong> 1월 시행된 AI 기본법은 시행 1년을 앞두고 있다. 기업 입장에서는 계도 기간이 끝난 뒤의 실제 집행 방식을 지켜봐야 한다(15장).</p>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>11~12월에만 Fable 5.2, GPT-6.2·6.3 Astra, Gemini 4 Carbon·Hydrogen이 나왔다. 최상위 모델 간 점수 차는 1~2점으로 좁혀졌다.</li>
+      <li>최상위 모델 API 정가는 입력 8달러·출력 40달러로 수렴했고, 차이는 작업당 비용에서 난다.</li>
+      <li>GPT-6.3 Astra는 음성·영상을 직접 이해하고 기한까지 멈추지 않고 일한다. '끝까지 맡기는' 방향의 진화다.</li>
+      <li>엔비디아 분기 매출 1,158억 달러, 삼성전자 DS부문 분기 영업이익 106.5조 원. AI 수요는 빅테크를 넘어 산업 전반으로 퍼지고 있다.</li>
+      <li>EU는 추가 의무를 시행했고 미국에서는 주 정부들이 AI 기업을 상대로 소송을 냈다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">우리 회사라면?</span>
+    <ol>
+      <li>모델이 한 달마다 바뀌는 환경에서 우리는 어떤 모델을 쓰는지가 아니라 <em>모델을 바꿔 끼우는 능력</em>을 갖추고 있는가?</li>
+      <li>우리 팀의 대표 업무 세 가지를 골라 '작업당 비용'을 재 본다면, 어떤 모델 조합이 가장 경제적일까?</li>
+      <li>마이크론처럼 AI 투자 효과를 수율·생산량 같은 사업 지표로 말할 수 있으려면 무엇부터 측정해야 할까?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">CNBC, "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds", 2026.11.9; SD Times, "Anthropic introduces Claude Fable 5.2, Mythos 5.2"; LLM Stats 정리. 벤치마크는 회사 발표치. <a class="back" href="#r1">↩</a></li>
+      <li id="n2">The Decoder, "OpenAI launches GPT-6.2 Astra and Sol with lower API prices and some benchmark gains"; DataCamp, "GPT-6.2 Astra and Sol". Epoch AI ECI 수치는 Epoch AI의 출시 전 독립 평가. <a class="back" href="#r2">↩</a></li>
+      <li id="n3">Fortune, 2026.12.11; SiliconANGLE, "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements", 2026.12.11; DeepLearning.AI <i>The Batch</i>. Artificial Analysis 순위는 2차 보도에서 재인용. <a class="back" href="#r3">↩</a></li>
+      <li id="n4">Analytics India Magazine, Interesting Engineering, TestingCatalog의 Gemini 4 Hydrogen 출시 보도(2026.11.12). Carbon 발표·정식 출시일은 2차 자료 기준. <a class="back" href="#r4">↩</a></li>
+      <li id="n5">Venture Atlas, "Google introduces Gemini 4 Live and a faster translator", 2026.12.2. 속도 수치는 Google 발표치. <a class="back" href="#r5">↩</a></li>
+      <li id="n6">Qwen·DeepSeek 공개일은 비교 블로그(Wavect, ComputingForGeeks)와 위키백과 등 2차 자료 기준이며 자료마다 하루 이틀 차이가 있다. <a class="back" href="#r6">↩</a></li>
+      <li id="n7">아시아경제, "독파모 업스테이지·SKT·LG 3파전…3차 평가 최종전 남았다", 2026.8.18; 디일렉 등. <a class="back" href="#r7">↩</a></li>
+      <li id="n8">Google 블로그, "Nano Banana 3 brings precise creative control to your images", 2026.12.8; 9to5Google, Digital Trends 보도. <a class="back" href="#r8">↩</a></li>
+      <li id="n9">GPT-6 Cyber는 출시 추적 사이트 등 2차 자료 기준. Mythos 5.2 수치는 Anthropic 발표치(Digital Trends, SD Times 보도). GPT-6.3 Astra 보안 제한은 SiliconANGLE 보도. <a class="back" href="#r9">↩</a></li>
+      <li id="n10">NVIDIA, "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027", 2026.11; Jon Peddie Research, Guru3D 정리. 고객 구성은 CFO 코멘터리 기준. <a class="back" href="#r10">↩</a></li>
+      <li id="n11">삼성전자 뉴스룸, "삼성전자 2026년 3분기 실적 발표", 2026.10.29; 이투데이 보도. <a class="back" href="#r11">↩</a></li>
+      <li id="n12">Seeking Alpha, "Nvidia clears Samsung, SK Hynix, and Micron for next-gen Vera Rubin HBM4 supply, CEO says". 점유율은 시장조사 기관 추정으로 보도마다 다르다. <a class="back" href="#r12">↩</a></li>
+      <li id="n13">TrendForce, "NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4, Rubin GPU Bandwidth Cut 13%", 2026.10.27. <a class="back" href="#r13">↩</a></li>
+      <li id="n14">마이크론 2027 회계연도 1분기 실적 발표(2026.12) 관련 TokenPost, Crypto Briefing, TipRanks 보도. 10배 수치는 회사 주장이며 계산 근거는 공개되지 않았다. <a class="back" href="#r14">↩</a></li>
+      <li id="n15">규제 동향 정리 블로그(Fairspire, Cubbbix) 등 2차 자료 기준. EU 공식 관보와 집행위원회 자료로 확인이 필요하다. <a class="back" href="#r15">↩</a></li>
+      <li id="n16">ABC News, "States sue AI companies over alleged 'imminent' threat posed by products", 2026.12.16; ABC(호주), ITPro 보도. <a class="back" href="#r16">↩</a></li>
+    </ol>
+  </section>
+
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

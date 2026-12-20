@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11장 기반 — 데이터·플랫폼·보안 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="11">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">11장 · 기반 — 데이터·플랫폼·보안</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">3부 · 전략</div>
+    <div class="num">11</div>
+    <h1>기반</h1>
+    <p class="subtitle">데이터 · 플랫폼 · 보안</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>에이전트 플랫폼을 다섯 계층으로 설계한다: 데이터·지식, 모델, 연결, 에이전트, 운영.</li>
+      <li>데이터 등급별로 어떤 모델을 쓸 수 있는지 한 장짜리 원칙을 제안한다.</li>
+      <li>에이전트에게 신원과 권한을 주는 거버넌스, 비용 관리, 벤더 종속 방지 원칙을 정한다.</li>
+    </ul>
+  </div>
+
+  <p>세 개의 축이 가치를 만든다면 기반은 그 가치가 무너지지 않게 한다. DS부문은 이미 GPU 인프라, 외부 모델 접근, 비용 관리 게이트웨이라는 좋은 출발점을 갖고 있다. 이 장은 그 위에 무엇을 더 쌓아야 하는지를 다룬다. 원칙은 7장의 ⑦~⑩이다. 플랫폼은 하나로, 모델은 중립으로, 맥락은 우리 손에, 통제는 설계 단계에.</p>
+
+  <h2><span class="sec-no">11.1</span><span class="t">다섯 계층의 에이전트 플랫폼</span></h2>
+
+  <figure>
+    <div class="table-title">표 11-1. 플랫폼 계층 구조 (제안)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>계층</th><th>구성 요소</th><th>통제 원칙</th></tr></thead>
+      <tbody>
+        <tr><td><b>⑤ 운영</b></td><td>평가(eval) 체계, 행동 기록·감사, 비용 관리(FinOps), 성과 대시보드</td><td>직접 운영</td></tr>
+        <tr><td><b>④ 에이전트</b></td><td>에이전트 등록부(신원·권한·담당자), 템플릿, 오케스트레이션, 사람 승인 흐름</td><td>직접 통제</td></tr>
+        <tr><td><b>③ 연결</b></td><td>MES·ERP·PLM·EDA·계측 시스템용 MCP 서버 카탈로그, 에이전트 간 통신(A2A)</td><td>표준 기반, 직접 관리</td></tr>
+        <tr><td><b>② 모델</b></td><td>모델 게이트웨이, 자체 모델(가우스), 외부 프런티어 모델, 사내 구축 오픈 모델, 도메인 특화 모델</td><td>멀티 벤더, 교체 가능</td></tr>
+        <tr><td><b>① 데이터·지식</b></td><td>팹·설계·경영 데이터 제품, 반도체 온톨로지, 불량·조치 지식 베이스, 평가 데이터셋</td><td>회사 핵심 자산</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </figure>
+
+  <h3>① 데이터·지식: 진짜 해자</h3>
+  <p>모델은 몇 주마다 바뀌지만 '이 설비의 이 알람은 보통 이 부품 문제'라는 지식은 회사에만 있다. 이 계층의 핵심은 <strong>반도체 온톨로지</strong>다. 제품, 로트, 웨이퍼, 공정 단계, 설비, 레시피, 계측 항목, 불량 유형, 고객 같은 개념과 그 관계를 하나의 체계로 정의한다. 그러면 설계 데이터와 팹 데이터, ERP 데이터를 에이전트가 같은 언어로 엮을 수 있다. N-ERP의 표준 기준 정보가 출발점이 된다. 또 하나의 자산은 <strong>평가 데이터셋</strong>이다. '좋은 원인 분석', '좋은 8D 보고서'가 무엇인지 사례로 정의해 두면 모델이 바뀔 때마다 몇 시간 안에 새 모델을 검증할 수 있다.</p>
+
+  <h3>② 모델: 하나의 게이트웨이, 여러 개의 모델</h3>
+  <p>DS부문이 AWS와 함께 만든 게이트웨이(2장)는 이 계층의 씨앗이다. 이를 전 부문 공통의 관문으로 키워, 모든 모델 호출이 게이트웨이를 거치게 한다. 게이트웨이는 데이터 등급에 따라 갈 수 있는 모델을 정하고(11.2절), 비용을 팀별로 배분하고, 모델 교체를 한 곳에서 처리한다.</p>
+
+  <h3>③ 연결: MCP 서버 카탈로그</h3>
+  <p>에이전트가 일하려면 시스템에 접근해야 한다. MES, ERP, PLM, EDA 도구, 계측 데이터베이스마다 표준 연결(MCP 서버)을 한 번 만들어 카탈로그에 등록하면, 모든 에이전트가 재사용한다. 연결마다 읽기·쓰기 권한을 따로 정의하고, 쓰기 권한은 승인 흐름과 묶는다.</p>
+
+  <h3>④ 에이전트: 등록부와 오케스트레이션</h3>
+  <p>SAP의 ERP 에이전트, EDA 업체의 설계 에이전트, 사내에서 만든 에이전트가 함께 일하게 된다. 이들을 조율하는 오케스트레이션 계층은 <strong>회사가 직접 통제</strong>해야 한다(7장 ⑨). 그래야 한 벤더가 정책을 바꿔도 프로세스가 멈추지 않는다.</p>
+
+  <h2><span class="sec-no">11.2</span><span class="t">데이터 등급별 모델 원칙</span></h2>
+
+  <p>DS부문은 국가핵심기술을 다룬다. 보안 원칙이 모호하면 현업은 아무것도 못 하거나, 몰래 쓴다. 둘 다 위험하다. 답은 <strong>등급을 나누고 등급마다 분명히 여는 것</strong>이다.</p>
+
+  <figure>
+    <div class="table-title">표 11-2. 데이터 등급별 모델 사용 원칙 (제안)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>등급</th><th>예시</th><th>허용 모델</th><th>추가 통제</th></tr></thead>
+      <tbody>
+        <tr><td>공개</td><td>발표 자료, 공개 논문, 시장 정보</td><td>모든 승인 모델</td><td>—</td></tr>
+        <tr><td>사내 일반</td><td>일반 업무 문서, 사내 공지, 코드(비핵심)</td><td>외부 프런티어 모델(기업 계약, 학습 미사용·저장 제한 조건)</td><td>게이트웨이 경유, 기록</td></tr>
+        <tr><td>기밀</td><td>고객 정보, 제품 사양, 가격·계약, 수율 요약</td><td>사내 구축 모델 또는 전용 격리 환경의 외부 모델</td><td>목적 승인, 비식별화, 출력 검사</td></tr>
+        <tr><td>극비</td><td>공정 레시피, 설계 원본, 국가핵심기술 해당 정보</td><td>사내 구축 모델만(망 분리)</td><td>최소 권한, 전수 감사, 반출 차단</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>등급 정의와 허용 모델은 보안·법무 부서와 함께 확정해야 한다. 사내 구축 오픈 모델의 원산지·라이선스 정책도 함께 정한다.</figcaption>
+  </figure>
+
+  <p>이 표의 목적은 '금지 목록'이 아니라 <strong>'허용 목록'</strong>을 만드는 데 있다. 공개·사내 일반 등급에서는 최신 모델을 마음껏 쓰게 하고, 기밀·극비 등급에서는 사내 모델과 격리 환경을 빠르게 키운다. DX부문과 DS부문의 정책 온도 차(2장)도 이 표 하나로 정리할 수 있다. 데이터 등급이 같으면 정책이 같다.</p>
+
+  <h3>에이전트 시대의 새로운 위협</h3>
+  <ul>
+    <li><strong>프롬프트 인젝션.</strong> 고객 문서나 외부 웹 페이지에 숨긴 명령이 에이전트를 조종할 수 있다. 외부 입력을 다루는 에이전트는 쓰기 권한을 최소화한다.</li>
+    <li><strong>권한 누적.</strong> 편의를 위해 준 권한이 쌓여 에이전트 하나가 너무 많은 시스템에 접근하게 된다. 분기마다 권한을 재점검한다.</li>
+    <li><strong>출력을 통한 유출.</strong> 에이전트가 만든 보고서와 코드에 기밀이 섞여 나갈 수 있다. 출력 검사를 게이트웨이에 둔다.</li>
+  </ul>
+
+  <h2><span class="sec-no">11.3</span><span class="t">에이전트 거버넌스</span></h2>
+
+  <p>SKT가 에이전트에 사번을 준 것(4장)은 상징적이다. 에이전트가 수천 개가 되면 다음 질문에 답할 수 있어야 한다.</p>
+  <ul>
+    <li><strong>누구인가?</strong> 모든 에이전트는 등록부에 이름, 목적, 담당자(사람), 자율 수준을 등록한다.</li>
+    <li><strong>무엇을 할 수 있나?</strong> 접근 가능한 시스템과 데이터 등급, 읽기·쓰기 범위를 명시한다.</li>
+    <li><strong>무엇을 했나?</strong> 모든 행동은 기록되고 감사할 수 있다.</li>
+    <li><strong>누가 책임지나?</strong> 에이전트의 결과는 담당자와 프로세스 오너가 책임진다. '에이전트가 했다'는 면책 사유가 아니다.</li>
+    <li><strong>잘하고 있나?</strong> 정확도, 사람의 수정률, 비용을 측정해 자율 수준을 올리거나 내린다.</li>
+  </ul>
+
+  <h2><span class="sec-no">11.4</span><span class="t">비용 관리</span></h2>
+
+  <p>에이전트는 사람보다 훨씬 많은 토큰을 쓴다. 최상위 모델의 정가가 100만 토큰당 입력 8달러, 출력 40달러 수준으로 수렴했지만, 같은 일도 모델과 설계에 따라 작업당 비용이 몇 배씩 차이 난다.<sup class="fn"><a href="#n1" id="r1">1</a></sup> 비용 관리 원칙은 세 가지다. 첫째, <strong>작업당 비용으로 잰다.</strong> 둘째, <strong>업무 난이도에 따라 모델을 나눠 쓴다.</strong> 어려운 판단에는 최상위 모델, 반복 작업에는 빠르고 싼 모델. 셋째, <strong>비용은 성과와 함께 본다.</strong> 수율 이슈 하나를 하루 일찍 잡는 가치에 비하면 토큰 비용은 작다. 반대로 성과 지표 없이 비용만 늘어나는 에이전트는 정리한다.</p>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>플랫폼은 데이터·지식, 모델, 연결, 에이전트, 운영 다섯 계층이다. 데이터·지식과 오케스트레이션은 직접 통제한다.</li>
+      <li>반도체 온톨로지와 평가 데이터셋이 모델이 바뀌어도 남는 진짜 자산이다.</li>
+      <li>데이터 등급(공개·사내 일반·기밀·극비)마다 허용 모델을 분명히 정해 '안전하게 빨리' 간다.</li>
+      <li>모든 에이전트는 등록·권한·기록·책임·성과 측정의 대상이다.</li>
+      <li>비용은 작업당 비용으로 재고, 성과와 함께 판단한다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>지금 우리 업무 데이터 가운데 등급이 정해지지 않아 AI 활용이 막혀 있는 것은 무엇인가?</li>
+      <li>현재 운영 중인 에이전트와 자동화 봇의 목록과 권한을 한 곳에서 볼 수 있는가?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">2026년 11~12월 OpenAI(GPT-6.2·6.3 Astra)와 Anthropic(Claude Fable 5.2)의 발표 가격. The Decoder, CNBC, SiliconANGLE 보도. <a class="back" href="#r1">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

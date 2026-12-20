@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6장 엔터프라이즈 PI의 새 표준 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="6">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">6장 · 엔터프라이즈 PI의 새 표준</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">2부 · 벤치마킹</div>
+    <div class="num">06</div>
+    <h1>엔터프라이즈 PI의<br>새 표준</h1>
+    <p class="subtitle">ERP 위의 에이전트, 프로세스 인텔리전스, AI-퍼스트 운영 모델</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>SAP는 2026년 '자율 기업(Autonomous Enterprise)'을 내걸고 ERP 전체를 에이전트로 돌리겠다고 발표했다. 동시에 외부 에이전트의 접근은 좁히고 있다.</li>
+      <li>프로세스 마이닝은 에이전트에게 업무 맥락을 주는 '프로세스 인텔리전스'로 진화했다.</li>
+      <li>컨설팅 업계의 결론은 하나다. 성과는 E2E 재설계와 사람·프로세스 투자에서 나온다.</li>
+    </ul>
+  </div>
+
+  <p>DS부문의 경영 운영은 ERP 위에서 돌아간다. 주문, 구매, 생산 계획, 결산이 모두 그렇다. 그래서 ERP 회사와 프로세스 도구 회사들이 에이전트를 어떻게 넣고 있는지는 PI 전략의 직접적인 전제 조건이다. 이 장은 엔터프라이즈 소프트웨어와 다른 산업의 선도 기업, 그리고 컨설팅 업계의 분석을 함께 본다.</p>
+
+  <h2><span class="sec-no">6.1</span><span class="t">SAP — ERP를 에이전트로 돌린다</span></h2>
+
+  <p>SAP는 2026년 5월 연례 행사 Sapphire에서 '자율 기업'을 비전으로 내걸었다. 재무, 공급망, 구매, 인사, 고객 관리 영역에 걸쳐 50개의 업무별 Joule 어시스턴트가 224개의 에이전트 팀을 조율하는 구조다. 모든 ERP 업무를 Joule 화면 하나에서 처리하는 'Joule Work', 기업이 직접 에이전트를 만드는 'Joule Studio', 다른 회사 에이전트와 협업하는 A2A 기능이 2026년 4분기 정식 출시 예정이었다. 재무 결산 전 과정을 여러 에이전트가 나눠 맡는 결산 어시스턴트도 소개됐다. SAP는 Joule 에이전트를 움직이는 기반 모델 가운데 하나로 Anthropic의 Claude를 쓴다고 밝혔다.<sup class="fn"><a href="#n1" id="r1">1</a></sup></p>
+
+  <h3>주의할 점 두 가지</h3>
+  <p>첫째, <strong>성숙도</strong>다. 포레스터는 발표된 에이전트 상당수가 정식 출시, 얼리 어답터, 미리보기 단계가 섞여 있고, 발표 시점에 공개된 운영 사례가 하나도 없었다고 지적했다.<sup class="fn"><a href="#n2" id="r2">2</a></sup> 둘째, <strong>종속</strong>이다. SAP의 2026년 API 정책은 외부 AI 에이전트의 API 접근을 제한하고 에이전트 트래픽을 SAP가 인정한 경로로 유도한다는 분석이 나왔다.<sup class="fn"><a href="#n3" id="r3">3</a></sup> 포레스터도 '자율 기업은 믿을 만하지만 집중 위험을 동반한다'고 평가했다. 또 SAP 클라우드 ERP로 상당 부분을 옮기겠다고 약속한 고객에게만 일부 AI 기능을 열어 주는 조건도 붙었다.</p>
+
+  <p>N-ERP를 SAP 기반으로 운영해 온 DS부문에게 이 흐름은 양날의 칼이다. ERP 안의 정형 업무는 SAP 에이전트가 빠르게 자동화해 줄 수 있다. 그러나 반도체 고유의 업무, 곧 팹 데이터와 고객 품질과 설계 정보가 얽힌 일은 ERP 밖에 있다. 이 일을 ERP 에이전트와 엮으려면 <strong>회사가 직접 통제하는 오케스트레이션 계층</strong>이 필요하다(11장).</p>
+
+  <h2><span class="sec-no">6.2</span><span class="t">프로세스 마이닝에서 프로세스 인텔리전스로</span></h2>
+
+  <p>프로세스 마이닝은 시스템 기록을 분석해 실제 업무가 어떻게 흘러가는지 보여 주는 기술이다. PI 2.0의 대표 도구였다. 2026년 들어 이 분야의 질문이 "무슨 일이 있었나"에서 "무슨 일이 일어날 것이고 무엇을 해야 하나"로 바뀌었다. 대표 업체 Celonis는 5월 'Context Model'을 내놓으며 이를 기업 데이터와 AI 에이전트 사이의 맥락 계층으로 규정했다. 에이전트가 일을 할 때 이 주문이 지금 어느 단계에 있고, 과거 비슷한 건은 어떻게 처리됐는지 알려 주는 역할이다.<sup class="fn"><a href="#n3" id="r3b">3</a></sup></p>
+
+  <p>업계 조사도 같은 방향을 가리킨다. 프로세스 혁신 실무자 조사에서 23%가 프로세스 인텔리전스를, 40%가 AI 에이전트를 혁신에 쓰고 있다고 답했고, 59%가 1년 안에 에이전트에 투자할 계획이라고 답했다.<sup class="fn"><a href="#n4" id="r4">4</a></sup> 시사점은 이렇다. <strong>에이전트는 프로세스의 지도가 있어야 길을 잃지 않는다.</strong> PI 2.0 시절 쌓은 프로세스 마이닝 자산은 버릴 것이 아니라 에이전트의 맥락 자산으로 다시 쓸 수 있다.</p>
+
+  <h2><span class="sec-no">6.3</span><span class="t">다른 산업의 선도 기업</span></h2>
+
+  <h3>JPMorgan — 전 직원 플랫폼과 수백 개의 운영 사례</h3>
+  <p>JPMorgan의 사내 AI 플랫폼 'LLM Suite'는 약 20만 명이 매일 쓰고, 450개가 넘는 활용 사례가 운영 중인 것으로 알려졌다.<sup class="fn"><a href="#n5" id="r5">5</a></sup> 규제가 엄격한 금융업에서 하나의 플랫폼으로 전 직원 확산과 통제를 동시에 해낸 사례다. 보안 요구가 높은 반도체 회사가 참고할 만하다.</p>
+
+  <h3>SKT — 에이전트를 구성원으로</h3>
+  <p>4장에서 본 SKT의 'AX 혁신 2.0'은 에이전트에 사번과 권한을 부여해 사람처럼 관리한다. 에이전트가 수백, 수천 개로 늘어날 때 누가 무엇을 할 수 있는지 관리하는 문제는 기술보다 인사·조직의 문제가 된다는 것을 보여 준다.</p>
+
+  <h3>SK AX — 그룹 차원의 '에이전틱 엔터프라이즈'</h3>
+  <p>SK그룹의 IT 계열사 SK AX는 2026년 6월 '에이전틱 엔터프라이즈' 비전을 내걸고, 수많은 에이전트를 연결·조율하면서 보안, 품질 편차, 비용 증가를 함께 통제하는 플랫폼을 내놓았다.<sup class="fn"><a href="#n6" id="r6">6</a></sup> 그룹 계열사(SK하이닉스 포함)에 같은 기반을 공급하는 구조다. 삼성 역시 삼성SDS가 그룹 AX를 지원하고 있어 비교해 볼 만하다.</p>
+
+  <h2><span class="sec-no">6.4</span><span class="t">컨설팅 업계의 결론</span></h2>
+
+  <figure>
+    <div class="table-title">표 6-1. 주요 분석이 말하는 AX 성공 조건</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>출처</th><th>핵심 메시지</th></tr></thead>
+      <tbody>
+        <tr><td>BCG (2026)</td><td>E2E 재설계 여부가 비용 절감 60%와 20% 미만을 가른다</td></tr>
+        <tr><td>McKinsey (2026.9~10)</td><td>에이전트의 가치는 '조율세' 감소에서 나온다. 투자의 약 70%는 사람과 프로세스, 인터페이스 재설계에 6~12개월</td></tr>
+        <tr><td>Deloitte (2026)</td><td>현재 운영 안에서 자동화 기회를 찾지 말고 E2E 프로세스를 다시 보라</td></tr>
+        <tr><td>Gartner (2025.6)</td><td>에이전트 프로젝트 40% 이상이 2027년까지 중단. 2028년 일상 업무 결정의 15%를 에이전트가 자율 수행</td></tr>
+        <tr><td>McKinsey 실태조사 (2026.8)</td><td>AI가 영업이익에 기여했다는 응답 37%로 정체. 고성과 기업은 약 6%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>각 장 미주의 출처 참고. 일부는 2차 요약에서 인용했다.</figcaption>
+  </figure>
+
+  <p>표의 메시지는 놀랍도록 일치한다. 기술은 이미 충분히 좋다. 차이는 <strong>일을 다시 짜는가</strong>, 그리고 <strong>사람과 조직에 돈을 쓰는가</strong>에서 난다. 고성과 기업이 6%에 불과하다는 것은 거꾸로 말하면 아직 대부분의 기업이 출발선 근처에 있다는 뜻이기도 하다. DS부문이 지금 E2E 재설계에 들어가면 업계의 앞줄에 설 수 있다.</p>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>SAP는 50개 어시스턴트와 224개 에이전트로 '자율 기업'을 내걸었지만, 성숙도는 아직 섞여 있고 외부 에이전트 접근 제한이라는 종속 위험이 있다.</li>
+      <li>프로세스 인텔리전스는 에이전트에게 업무 맥락을 주는 계층으로 진화했다. 기존 프로세스 마이닝 자산을 다시 쓸 수 있다.</li>
+      <li>JPMorgan, SKT, SK AX는 단일 플랫폼, 에이전트 신원 관리, 그룹 공통 기반이라는 해법을 보여 준다.</li>
+      <li>컨설팅 업계의 공통 결론은 E2E 재설계와 사람·프로세스 투자다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>SAP 에이전트에 맡길 업무와 우리가 직접 오케스트레이션할 업무의 경계는 어디인가?</li>
+      <li>우리가 가진 프로세스 마이닝·BI 자산 가운데 에이전트의 맥락으로 다시 쓸 수 있는 것은 무엇인가?</li>
+      <li>삼성SDS 등 그룹 역량과 DS부문 자체 역량의 역할 분담은 어떻게 하는 것이 좋을까?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">TechTarget, "SAP unveils agentic AI tools to partially automate ERP suite", 2026.5; SAP Sapphire 2026 Innovation News Guide; SAP News, "Future enterprise: autonomous", 2026.5. <a class="back" href="#r1">↩</a></li>
+      <li id="n2">Forrester, "SAP Sapphire 2026: The Autonomous Enterprise Is Credible, But It Comes With Concentration Risk". <a class="back" href="#r2">↩</a></li>
+      <li id="n3">Kai Waehner, "Process Intelligence Landscape 2026: Mining, Orchestration, and the Agentic AI Shift", 2026.7.22. SAP API 정책에 관한 내용은 이 분석가의 해석이다. <a class="back" href="#r3">↩</a></li>
+      <li id="n4">Process Excellence Network, <i>PEX Report 2025/26</i>; "10 process excellence trends for 2026". <a class="back" href="#r4">↩</a></li>
+      <li id="n5">기업 AI 사례 정리 블로그 등 2차 자료. JPMorgan 공식 자료로 확인이 필요하다. <a class="back" href="#r5">↩</a></li>
+      <li id="n6">헤럴드경제, "에이전틱 엔터프라이즈 시대 '활짝'…SK AX, AI로 기업 성장 이끈다", 2026.6; SK AX 뉴스룸. <a class="back" href="#r6">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

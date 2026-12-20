@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3장 PI 3.0 — 에이전트 시대의 프로세스 혁신 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="3">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">3장 · PI 3.0 — 에이전트 시대의 프로세스 혁신</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">1부 · 진단</div>
+    <div class="num">03</div>
+    <h1>PI 3.0</h1>
+    <p class="subtitle">에이전트 시대의 프로세스 혁신</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>PI는 ERP로 절차를 표준화한 1.0, RPA와 프로세스 마이닝으로 반복을 없앤 2.0을 거쳐, 사람과 에이전트가 함께 일하는 3.0으로 넘어가고 있다.</li>
+      <li>PI 3.0의 설계 단위는 '흐름도'가 아니라 '목표·규칙·도구·사람의 자리'다.</li>
+      <li>프로세스마다 자율 수준(L0~L5)을 정하고, 일곱 가지 설계 원칙을 따른다.</li>
+    </ul>
+  </div>
+
+  <p>삼성전자에서 PI라는 말은 낯설지 않다. ERP를 깔고, 표준 프로세스를 정하고, 전 세계 법인에 같은 방식을 심는 일을 수십 년 해 왔다. 그런데 2025년 이후 PI의 의미가 바뀌었다. 바꾸려는 대상이 '사람이 처리하는 절차'에서 '사람과 에이전트가 함께 처리하는 절차'로 넓어졌기 때문이다. 이 장은 그 변화를 정리하고, 3부 전략에서 쓸 공통 언어를 만든다.</p>
+
+  <h2><span class="sec-no">3.1</span><span class="t">PI의 세 시대</span></h2>
+
+  <figure>
+    <div class="table-title">표 3-1. PI 1.0 · 2.0 · 3.0 비교</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th></th><th>PI 1.0<small>1990~2000년대</small></th><th>PI 2.0<small>2010년대~</small></th><th>PI 3.0<small>2025년~</small></th></tr></thead>
+      <tbody>
+        <tr><td>핵심 질문</td><td>절차를 어떻게 표준화할까</td><td>반복을 어떻게 없앨까</td><td>누가(사람 또는 에이전트) 무엇을 판단할까</td></tr>
+        <tr><td>대표 기술</td><td>ERP, BPR</td><td>RPA, 프로세스 마이닝, BI</td><td>AI 에이전트, MCP, 프로세스 인텔리전스, 디지털 트윈</td></tr>
+        <tr><td>자동화 대상</td><td>거래 기록</td><td>정형화된 반복 클릭</td><td>문서 해석, 분석, 판단이 섞인 비정형 업무</td></tr>
+        <tr><td>설계 단위</td><td>흐름도와 표준 절차서</td><td>작업 단위(태스크)</td><td>목표·규칙·도구·사람의 자리</td></tr>
+        <tr><td>사람의 역할</td><td>절차에 따라 입력·승인</td><td>예외 처리, 봇 관리</td><td>목표 설정, 승인, 예외 판단, 에이전트 감독</td></tr>
+        <tr><td>성과 지표</td><td>표준 준수율, 시스템 통합</td><td>처리 시간, 자동화율</td><td>E2E 사이클 타임, 사업 지표, 자율화율</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </figure>
+
+  <p>PI 1.0은 회사 전체가 같은 언어로 거래를 기록하게 만들었다. PI 2.0은 그 위에서 사람이 반복하던 클릭과 복사를 봇에게 넘겼다. 그러나 RPA 봇은 화면이 조금만 바뀌어도 멈췄고, 판단이 들어가는 일은 손대지 못했다. 반도체 회사의 사무 업무 중 상당 부분은 바로 이 '판단이 섞인 일'이다. 고객 불량 보고서를 읽고 원인을 추정하고, 여러 부서의 데이터를 모아 수요 계획을 조정하고, 설계 변경이 공정에 미칠 영향을 따지는 일이다.</p>
+
+  <p>PI 3.0은 이 영역을 연다. 에이전트는 문서를 읽고, 여러 시스템에서 데이터를 조회하고, 분석하고, 초안을 쓰고, 다음 단계를 제안하거나 직접 실행한다. 그래서 프로세스를 설계하는 방식도 바뀐다. "1단계 입력, 2단계 검토, 3단계 승인"이라는 흐름도 대신 <strong>"이 목표를 이 규칙 안에서 이 도구로 달성하되, 이런 경우엔 사람에게 넘겨라"</strong>라는 정의가 설계의 중심이 된다.</p>
+
+  <h2><span class="sec-no">3.2</span><span class="t">무엇이 근본적으로 달라졌나</span></h2>
+
+  <h3>조율 비용이 줄어든다</h3>
+  <p>맥킨지는 2026년 보고서에서 에이전트가 줄이는 가장 큰 비용을 '조율세(coordination tax)'라고 불렀다. 정보를 모으고, 전달하고, 맞춰 보는 데 드는 시간이다. 에이전트가 이 일을 맡으면 조직은 더 적은 단계와 더 적은 인계로 결정을 내릴 수 있다. 맥킨지는 이런 인터페이스 재설계에 6~12개월이 걸리고, 투자의 약 70%가 기술이 아니라 사람과 프로세스에 들어간다고 추정했다.<sup class="fn"><a href="#n1" id="r1">1</a></sup></p>
+
+  <h3>나쁜 프로세스도 빨라진다</h3>
+  <p>반대로 위험도 커졌다. 기존 절차를 그대로 둔 채 에이전트를 붙이면 불필요한 단계까지 빠르게 돌아간다. 사람을 위해 만든 승인 단계, 보고서 양식, 인계 지점이 에이전트에게는 아무 의미가 없을 수 있다. 딜로이트는 현재 운영 안에서 자동화 기회를 찾지 말고 끝에서 끝까지의 프로세스를 다시 보라고 권고했다.<sup class="fn"><a href="#n2" id="r2">2</a></sup> PI 3.0의 첫 질문은 "어디에 AI를 붙일까"가 아니라 <em>"에이전트가 있다면 이 일을 처음부터 어떻게 짤까"</em>다.</p>
+
+  <h3>프로세스가 '살아 있는' 대상이 된다</h3>
+  <p>과거의 프로세스는 한 번 설계하면 몇 년을 썼다. 에이전트가 들어간 프로세스는 모델이 바뀔 때마다 할 수 있는 일이 늘어난다. 2026년 11~12월에만 OpenAI, Anthropic, Google이 모두 최상위 모델을 바꿨다. 최상위 모델은 이제 3~4주마다 바뀐다. 프로세스도 정기적으로 다시 보고, 자율 수준을 한 단계씩 올리는 운영 체계가 필요하다.</p>
+
+  <h2><span class="sec-no">3.3</span><span class="t">자율 수준: L0에서 L5까지</span></h2>
+
+  <p>자동차의 자율주행처럼 프로세스에도 자율 수준을 정의할 수 있다. 실제로 EDA 업체 Synopsys는 반도체 설계 자동화에 L1~L5 단계를 제시하며 현재 업계 수준을 L3 근처로 봤다.<sup class="fn"><a href="#n3" id="r3">3</a></sup> 이 책은 업무 프로세스 전반에 쓸 수 있도록 다음과 같이 정의한다.</p>
+
+  <figure>
+    <div class="table-title">표 3-2. 프로세스 자율 수준 (제안)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>수준</th><th>이름</th><th>에이전트가 하는 일</th><th>사람이 하는 일</th></tr></thead>
+      <tbody>
+        <tr><td>L0</td><td>수동</td><td>없음</td><td>전부</td></tr>
+        <tr><td>L1</td><td>보조</td><td>질문에 답하고 초안을 쓴다</td><td>모든 작업을 직접 하고 결과를 고친다</td></tr>
+        <tr><td>L2</td><td>부분 자동</td><td>여러 단계를 수행한다</td><td>단계마다 확인하고 승인한다</td></tr>
+        <tr><td>L3</td><td>조건부 자율</td><td>정해진 범위에서 끝까지 수행한다</td><td>예외와 범위 밖 상황만 처리한다</td></tr>
+        <tr><td>L4</td><td>고도 자율</td><td>예외 대부분도 스스로 처리한다</td><td>사후 감사하고 목표를 조정한다</td></tr>
+        <tr><td>L5</td><td>완전 자율</td><td>목표 설정까지 스스로 제안한다</td><td>방향과 책임을 진다</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>모든 프로세스가 L5를 목표로 할 필요는 없다. 위험도와 되돌릴 수 있는지에 따라 목표 수준이 달라진다.</figcaption>
+  </figure>
+
+  <p>중요한 것은 프로세스마다 <strong>목표 수준을 다르게</strong> 정하는 것이다. 사내 문서 검색은 L4까지 가도 되지만, 고객에게 나가는 품질 보고서는 L2에 머물러야 할 수 있다. 팹에서 설비 파라미터를 바꾸는 일은 시뮬레이션으로 충분히 검증된 범위 안에서만 L3를 허용하는 식이다. 10장에서 다섯 개 E2E 프로세스의 목표 수준을 제안한다.</p>
+
+  <h2><span class="sec-no">3.4</span><span class="t">PI 3.0의 일곱 가지 설계 원칙</span></h2>
+
+  <ol>
+    <li><strong>절차가 아니라 목표와 제약으로 정의한다.</strong> "검토 후 승인"이 아니라 "불량 원인 후보를 근거와 함께 24시간 안에 제시하되, 고객 데이터는 외부 모델에 보내지 않는다"처럼 쓴다.</li>
+    <li><strong>데이터가 흐르는 길을 먼저 낸다.</strong> 에이전트는 접근할 수 없는 시스템의 일을 대신할 수 없다. MES, ERP, PLM, EDA 도구에 표준 연결(MCP 등)을 먼저 만든다.</li>
+    <li><strong>사람의 자리를 분명히 한다.</strong> 승인, 예외 판단, 학습(에이전트의 실수를 규칙으로 만드는 일) 세 자리 가운데 어디에 사람이 서는지 명시한다.</li>
+    <li><strong>모든 행동을 기록한다.</strong> 에이전트가 무엇을 보고 무엇을 했는지 추적할 수 있어야 감사와 개선이 가능하다.</li>
+    <li><strong>실패를 전제로 설계한다.</strong> 되돌릴 수 있는 행동과 없는 행동을 나누고, 되돌릴 수 없는 행동 앞에는 반드시 사람이나 검증 단계를 둔다.</li>
+    <li><strong>측정을 프로세스 안에 심는다.</strong> 사이클 타임, 예외율, 사람의 수정률을 자동으로 남겨 자율 수준을 올릴 근거로 쓴다.</li>
+    <li><strong>모델은 바꿀 수 있게 만든다.</strong> 특정 모델에 맞춘 프롬프트와 흐름은 몇 달 만에 낡는다. 평가 기준과 데이터, 도구 연결을 자산으로 삼는다.</li>
+  </ol>
+
+  <h2><span class="sec-no">3.5</span><span class="t">흔한 함정</span></h2>
+
+  <p>가트너는 2027년 말까지 에이전트형 AI 프로젝트의 40% 이상이 비용 증가, 불분명한 가치, 부족한 위험 통제 때문에 중단될 것으로 내다봤다. 또 '에이전트'를 내세우는 수천 개 업체 중 실제로 에이전트 기능을 갖춘 곳은 130곳 정도라며, 기존 챗봇이나 RPA에 이름만 바꿔 붙이는 '에이전트 워싱'을 경고했다.<sup class="fn"><a href="#n4" id="r4">4</a></sup> 2025년 6월의 전망이지만 지금도 유효한 경고다.</p>
+
+  <aside class="box">
+    <span class="label">점검표</span>
+    <h4>이런 과제는 다시 보라</h4>
+    <ul>
+      <li>성과 지표가 '사용자 수'나 '절감 시간'뿐이고 사업 지표와 연결되지 않는다.</li>
+      <li>프로세스 앞뒤 조직이 참여하지 않은 채 한 부서 안에서만 설계됐다.</li>
+      <li>에이전트 결과물을 사람이 처음부터 다시 검토해야 해서 실제 시간이 줄지 않는다.</li>
+      <li>특정 모델이나 특정 벤더 기능이 없으면 돌아가지 않는다.</li>
+      <li>실패했을 때 되돌리는 방법과 책임자가 정해져 있지 않다.</li>
+    </ul>
+  </aside>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>PI는 표준화(1.0), 반복 제거(2.0)를 거쳐 사람과 에이전트의 협업 설계(3.0)로 넘어왔다.</li>
+      <li>PI 3.0의 설계 단위는 목표·규칙·도구·사람의 자리다. 기존 절차에 AI를 붙이면 나쁜 프로세스도 빨라질 뿐이다.</li>
+      <li>프로세스마다 자율 수준(L0~L5)의 목표를 위험도와 되돌릴 수 있는지에 따라 다르게 정한다.</li>
+      <li>에이전트 프로젝트의 상당수는 중단될 것이다. 사업 지표, E2E 참여, 교체 가능성이 성패를 가른다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>우리 부서의 대표 프로세스는 지금 어느 자율 수준에 있고, 1년 뒤 어디까지 올릴 수 있는가?</li>
+      <li>우리 승인 단계 가운데 '사람이 실수할까 봐' 만든 것은 무엇이고, 에이전트 시대에도 필요한가?</li>
+      <li>에이전트가 되돌릴 수 없는 행동을 하게 될 지점은 어디인가?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">McKinsey, "Cutting the 'coordination tax': How agentic AI can reshape workflows", 2026.9(3자 요약 인용); McKinsey, "AI is changing work. Now it has to change the organization", 2026.10. <a class="back" href="#r1">↩</a></li>
+      <li id="n2">Deloitte, <i>Tech Trends 2026</i>, "The agentic reality check: Preparing for a silicon-based workforce". <a class="back" href="#r2">↩</a></li>
+      <li id="n3">Futurum Group, "Synopsys, Cadence, and Siemens Take Agentic Chip Design Autonomous at DAC", 2026; Tom's Hardware, "The state of agentic AI in chip design tools in 2026". <a class="back" href="#r3">↩</a></li>
+      <li id="n4">Gartner, "Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027", 2025.6.25. <a class="back" href="#r4">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

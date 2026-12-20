@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10장 다섯 개의 E2E 프로세스 재설계 — 에이전틱 팹, 에이전틱 오피스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-axpi" data-chapter="10">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">10장 · 다섯 개의 E2E 프로세스 재설계</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">3부 · 전략</div>
+    <div class="num">10</div>
+    <h1>다섯 개의<br>E2E 프로세스 재설계</h1>
+    <p class="subtitle">조직의 경계를 넘어 일을 다시 그리다</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>DS부문의 성과를 좌우하는 다섯 개 E2E 프로세스를 고른다: 개발→양산 이관, 수율 이슈 대응, 고객 품질 대응, 수요·공급 계획, 주문·결산.</li>
+      <li>각 프로세스의 현재 병목, 재설계 후 모습, 사람과 에이전트의 역할, 목표 자율 수준을 제시한다.</li>
+      <li>E2E 프로세스 오너 제도와 재설계 방법론(4단계)을 제안한다.</li>
+    </ul>
+  </div>
+
+  <p>9장의 등대 과제가 '점'이라면 이 장은 '선'이다. 수율 원인 분석 에이전트가 원인을 한 시간 만에 찾아도, 조치 승인에 사흘이 걸리고 고객 보고에 일주일이 걸리면 고객이 체감하는 속도는 그대로다. 병목은 대개 조직과 조직 사이, 시스템과 시스템 사이에 있다. E2E 재설계는 그 '사이'를 다시 그리는 일이다.</p>
+
+  <h2><span class="sec-no">10.1</span><span class="t">왜 이 다섯 개인가</span></h2>
+
+  <p>선정 기준은 세 가지다. 사업 지표에 직접 닿는가, 세 개 이상의 조직을 거치는가, 에이전트가 줄일 수 있는 조율(데이터 모으기, 맞춰 보기, 인계)이 많은가. 이 기준으로 고른 다섯 개는 R&amp;D·팹·오피스 세 축에 고르게 걸쳐 있다.</p>
+
+  <figure>
+    <div class="table-title">표 10-1. 5대 E2E 프로세스 개요 (제안)</div>
+    <div class="table-wrap">
+    <table class="book">
+      <thead><tr><th>프로세스</th><th>거치는 조직</th><th>핵심 지표</th><th>현재→목표 자율 수준</th></tr></thead>
+      <tbody>
+        <tr><td>① 개발→양산 이관<small>Design-to-Yield</small></td><td>설계, 공정개발, 제조, 품질, 테스트</td><td>이관 기간, 초기 수율 램프</td><td>L1 → L3</td></tr>
+        <tr><td>② 수율 이슈 대응<small>Detect-to-Correct</small></td><td>제조, 설비, 공정개발, 품질</td><td>감지→조치 시간, 수율 손실</td><td>L1 → L3(트윈 검증 범위 L4)</td></tr>
+        <tr><td>③ 고객 품질 대응<small>Complaint-to-Closure</small></td><td>품질, 영업, 제조, 설계, 테스트</td><td>8D 처리 기간, 재발률</td><td>L1 → L2+</td></tr>
+        <tr><td>④ 수요·공급 계획<small>Plan-to-Produce</small></td><td>영업, 마케팅, SCM, 제조, 재무</td><td>계획 주기, 예측 오차, 재고 일수</td><td>L1 → L3</td></tr>
+        <tr><td>⑤ 주문·결산<small>Order-to-Cash · Record-to-Report</small></td><td>영업, 물류, 재무, 회계</td><td>결산 일수, 수작업 비율</td><td>L2 → L4</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>현재 자율 수준은 공개 자료로 추정한 일반적인 수준이다.</figcaption>
+  </figure>
+
+  <h2><span class="sec-no">10.2</span><span class="t">① 개발→양산 이관</span></h2>
+  <p><strong>지금의 병목.</strong> 설계가 끝난 제품이 양산 수율에 오르기까지 설계, 공정개발, 제조, 테스트, 품질이 수많은 문서와 회의로 정보를 주고받는다. 설계 변경 하나가 어느 공정과 어느 테스트에 영향을 주는지 확인하는 데 며칠이 걸리고, 이관 체크리스트는 사람이 손으로 맞춘다.</p>
+  <p><strong>재설계 후.</strong> '이관 에이전트'가 설계 데이터, 공정 조건, 테스트 프로그램, 과거 유사 제품의 이슈 이력을 하나의 이관 패키지로 묶는다. 설계 변경이 생기면 영향받는 공정·테스트·문서를 자동으로 찾아 담당자에게 알리고, 체크리스트의 충족 여부를 데이터로 확인한다. 초기 양산 단계에서는 ② 수율 이슈 대응 프로세스와 바로 이어진다.</p>
+  <p><strong>사람의 자리.</strong> 이관 승인(Go/No-go), 고객 일정과의 트레이드오프 판단, 에이전트가 놓친 위험의 지적.</p>
+
+  <h2><span class="sec-no">10.3</span><span class="t">② 수율 이슈 대응</span></h2>
+  <ol class="flow" aria-label="재설계된 수율 이슈 대응 흐름">
+    <li><b>감지</b>감시 에이전트가 설비·계측 데이터에서 이상 신호를 포착</li>
+    <li><b>좁히기</b>분석 에이전트가 공정 이력·설비·자재를 교차 분석해 원인 후보와 근거 제시</li>
+    <li><b>검증</b>조치안을 디지털 트윈과 과거 사례로 사전 검증</li>
+    <li><b>조치</b>승인 범위 안은 자동 실행, 범위 밖은 엔지니어 승인</li>
+    <li><b>학습</b>결과를 지식 계층에 기록, 다음 감지 규칙 개선</li>
+  </ol>
+  <p class="flow-note">사람은 4단계 승인과 5단계 규칙화를 맡는다.</p>
+  <p>마이크론이 '며칠을 몇 분으로' 줄였다고 말한 것이 바로 2단계다. 그러나 이 프로세스의 진짜 가치는 2단계만 빨라지는 것이 아니라 감지에서 조치, 학습까지 끊김 없이 이어지는 데서 나온다. 엔지니어가 아침 회의에서 전날 데이터를 보는 대신, 회의에 들어갈 때 이미 원인 후보와 검증된 조치안이 준비되어 있는 모습이다.</p>
+
+  <h2><span class="sec-no">10.4</span><span class="t">③ 고객 품질 대응</span></h2>
+  <p><strong>지금의 병목.</strong> 고객 불량 접수부터 8D 보고서 제출까지 품질, 영업, 제조, 설계, 테스트가 데이터를 모으고 원인을 합의하는 데 시간이 걸린다. 맞춤형 HBM처럼 고객별 제품이 늘수록 부담은 커진다.</p>
+  <p><strong>재설계 후.</strong> 접수와 동시에 에이전트가 해당 로트의 제조·테스트 이력, 유사 불량 사례, 고객과의 과거 교신을 모아 '원인 가설 + 근거 + 8D 초안'을 만든다. 각 조직은 회의 전에 초안을 검토하고, 회의는 판단에만 쓴다.</p>
+  <p><strong>사람의 자리.</strong> 고객에게 나가는 모든 문서는 사람이 승인한다. 이 프로세스의 목표 자율 수준을 L2+로 낮게 잡은 이유다. 고객 신뢰는 되돌리기 어렵다.</p>
+
+  <h2><span class="sec-no">10.5</span><span class="t">④ 수요·공급 계획</span></h2>
+  <p><strong>지금의 병목.</strong> 월 단위 S&amp;OP 회의를 위해 영업 전망, 고객 신호, 생산 능력, 재고, 원자재를 여러 조직이 엑셀로 모으고 맞춘다. 숫자를 맞추는 데 시간을 다 쓰고 정작 시나리오 논의는 짧다.</p>
+  <p><strong>재설계 후.</strong> 에이전트가 수요 신호(고객 주문, 예측, 시장 데이터)와 공급 제약(팹 가동, 수율 전망, 자재)을 상시 통합하고, 수출 규제나 고객 일정 변경 같은 사건이 생기면 시나리오를 즉시 다시 계산한다. 회의는 월 단위에서 격주, 주 단위로 짧아지고, 사람은 시나리오 선택과 고객 배분 결정에 집중한다.</p>
+
+  <h2><span class="sec-no">10.6</span><span class="t">⑤ 주문·결산</span></h2>
+  <p>이 영역은 ERP 안에서 가장 정형화되어 있어 높은 자율 수준(L4)을 목표로 할 수 있다. 주문 접수, 출하 확인, 대금 대사, 결산 분개와 주석 작성은 ERP 업체의 에이전트(6장)를 적극 활용한다. 자체 역량은 반도체 특유의 판단, 예컨대 고객별 장기 계약 조건과 가격 조정, 재고 평가에 집중한다. 목표는 월 결산 일수를 절반으로 줄이고 재무 인력을 분석과 사업 지원으로 옮기는 것이다.</p>
+
+  <h2><span class="sec-no">10.7</span><span class="t">E2E 프로세스 오너와 재설계 방법</span></h2>
+
+  <p>다섯 개 프로세스는 모두 여러 조직을 거친다. 그래서 각 프로세스에 <strong>단일 오너</strong>가 필요하다. 오너는 E2E 지표에 책임지고, 프로세스 재설계 권한과 예산을 가지며, 관련 조직장들과 함께 분기마다 자율 수준을 점검한다. 조직의 장이 아니라 프로세스의 장이다.</p>
+
+  <ol class="flow" aria-label="재설계 4단계">
+    <li><b>측정</b>프로세스 마이닝으로 실제 흐름과 대기 시간, 인계 지점을 잰다(4주)</li>
+    <li><b>백지 설계</b>"에이전트가 있다면 처음부터 어떻게 짤까"로 목표 흐름을 그린다(4주)</li>
+    <li><b>등대 구현</b>가장 큰 병목 구간부터 에이전트를 넣고 지표를 비교한다(12주)</li>
+    <li><b>확장·상향</b>구간을 넓히고 지표에 따라 자율 수준을 한 단계씩 올린다(분기마다)</li>
+  </ol>
+  <p class="flow-note">첫 사이클은 약 6개월. 이후 분기 단위로 반복한다.</p>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>병목은 조직과 시스템 '사이'에 있다. 점(과제)이 아니라 선(E2E 프로세스)을 바꿔야 고객이 체감한다.</li>
+      <li>5대 프로세스: 개발→양산 이관, 수율 이슈 대응, 고객 품질 대응, 수요·공급 계획, 주문·결산.</li>
+      <li>자율 수준 목표는 위험에 따라 다르다. 고객 문서는 L2+, 결산은 L4까지.</li>
+      <li>프로세스마다 단일 오너를 두고, 측정→백지 설계→등대 구현→확장·상향의 4단계로 재설계한다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">논의할 질문</span>
+    <ol>
+      <li>다섯 프로세스 가운데 오너를 지정하기 가장 어려운 것은 무엇이고, 왜 그런가?</li>
+      <li>우리 회의 가운데 '숫자를 맞추는 데' 쓰는 시간은 얼마나 되는가?</li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>
