@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2장 1등이 매달 바뀌는 시장 — 2027, AI의 다음 장면</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-2027" data-chapter="2">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">2장 · 1등이 매달 바뀌는 시장</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">1부 · 기술</div>
+    <div class="num">02</div>
+    <h1>1등이<br>매달 바뀌는 시장</h1>
+    <p class="subtitle">모델 경쟁의 다음 라운드</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>최상위 모델의 출시 주기는 3~4주로 짧아졌고, 1위와 2위의 차이는 1~2점으로 좁혀졌다.</li>
+      <li>가격은 수렴하고, 차이는 '작업 하나에 드는 비용'에서 벌어진다.</li>
+      <li>중국의 공개 모델, 각국의 '소버린 AI', AI 회사들의 상장 준비가 2027년 경쟁 구도를 바꾼다.</li>
+    </ul>
+  </div>
+
+  <p>스마트폰 시장은 1년에 한 번 새 제품이 나온다. 반도체는 2년마다 새 공정이 나온다. AI 모델 시장은 그보다 훨씬 빠르다. 2026년 11월과 12월 두 달 동안만 미국의 세 프런티어 회사가 모두 한 번 이상 주력 모델을 바꿨다. Anthropic의 Claude Fable 5.2(11월 9일), Google의 Gemini 4 Carbon과 Hydrogen(11월), OpenAI의 GPT-6.2 Astra(11월 17일)와 GPT-6.3 Astra(12월 11일)가 잇달아 나왔다.<sup class="fn"><a href="#n1" id="r1">1</a></sup></p>
+
+  <h2><span class="sec-no">2.1</span><span class="t">왕좌는 한 달짜리</span></h2>
+
+  <p>이 두 달 동안 독립 평가 기관의 종합 순위 1위는 Fable 5.2에서 GPT-6.2 Astra(동점)로, 다시 Fable 5.2로 오갔다. 그리고 1위와 2위의 점수 차는 대부분 1~2점이었다.<sup class="fn"><a href="#n1" id="r1b">1</a></sup> 업무 현장에서는 거의 느낄 수 없는 차이다. 이것이 2027년 모델 경쟁의 첫 번째 특징이다. <strong>최고 성능은 더 이상 오래 독점할 수 있는 자산이 아니다.</strong></p>
+
+  <p>왜 이렇게 됐을까? 세 회사가 비슷한 규모의 연산 자원을 확보했고, 비슷한 기법(긴 추론, 강화학습, 도구 사용 훈련)을 쓰며, 서로의 결과를 몇 주 안에 따라잡을 수 있기 때문이다. 경쟁이 치열한 산업에서 흔히 보이는 모습이다. 1990년대 PC 시장에서 CPU 클록 속도가 그랬고, 2010년대 스마트폰 카메라 화소 수가 그랬다. 결국 승부는 성능 숫자에서 다른 곳으로 옮겨 갔다.</p>
+
+  <h2><span class="sec-no">2.2</span><span class="t">가격은 모이고, 비용은 벌어진다</span></h2>
+
+  <p>2026년 12월 현재 세 회사의 최상위 모델 API 정가는 입력 100만 토큰당 8달러, 출력 40달러 수준에서 거의 같아졌다.<sup class="fn"><a href="#n2" id="r2">2</a></sup> 그런데 같은 일을 시켜 보면 청구서는 몇 배씩 다르다. 모델마다 생각하는 길이, 도구를 부르는 횟수, 시행착오의 수가 다르기 때문이다. 예컨대 GPT-6.3 Astra는 지능 지수에서는 1위에 1점 뒤졌지만 작업당 비용은 약 4분의 1로 평가됐다.<sup class="fn"><a href="#n2" id="r2b">2</a></sup></p>
+
+  <p>그래서 2027년 기업이 모델을 고르는 기준은 '어느 모델이 가장 똑똑한가'에서 '우리 일 하나를 끝내는 데 얼마가 드는가'로 바뀐다. 이는 자동차를 고를 때 최고 속도보다 연비를 따지게 되는 것과 비슷하다. 어려운 일에는 비싼 모델을, 반복되는 일에는 싸고 빠른 모델을 섞어 쓰는 방식이 표준이 될 것이다.</p>
+
+  <p class="pull">2027년의 질문은 "누가 1등인가"가 아니라<br>"일 하나에 얼마인가"다.</p>
+
+  <h2><span class="sec-no">2.3</span><span class="t">닫는 쪽과 여는 쪽</span></h2>
+
+  <p>미국의 세 회사가 최상위 모델을 닫아 두고 API로만 파는 사이, 중국 회사들은 쓸 만한 모델을 공개하는 전략을 이어 갔다. 알리바바는 2026년 11월 최상위 Qwen4-Max는 API로만 내놓고, 12월 초 전체 350억 개 매개변수 중 30억 개만 켜서 쓰는 Qwen4-35B-A3B를 누구나 쓸 수 있게 공개했다. DeepSeek도 12월 V4.1-Flash의 새 버전을 공개했다.<sup class="fn"><a href="#n3" id="r3">3</a></sup> '최상위는 닫고 실용급은 연다'는 이중 전략이다.</p>
+
+  <p>공개 모델이 중요한 이유는 회사 안의 서버나 노트북에서 직접 돌릴 수 있기 때문이다. 데이터를 밖으로 보내기 어려운 기업, 특히 보안이 중요한 제조업에게는 매력적인 선택지다. 다만 중국산 모델을 업무에 쓰는 데 따르는 보안·규제 부담은 나라와 업종에 따라 다르고, 2027년에도 이 논쟁은 이어질 것이다.</p>
+
+  <p>또 하나의 흐름은 <strong>소버린 AI</strong>, 곧 나라마다 자기 언어와 데이터, 자기 인프라로 만든 AI를 갖추려는 움직임이다. 한국의 '독자 AI 파운데이션 모델' 사업은 2026년 8월 SK텔레콤, LG AI연구원, 업스테이지 세 팀으로 좁혀졌고, 최종 결과는 12월 21일 현재 아직 발표되지 않았다.<sup class="fn"><a href="#n4" id="r4">4</a></sup> 이에 대해서는 10장에서 다시 다룬다.</p>
+
+  <h2><span class="sec-no">2.4</span><span class="t">AI 회사, 주식시장에 서다</span></h2>
+
+  <p>2027년 모델 경쟁의 숨은 변수는 돈이다. 모델 하나를 훈련하는 데 드는 비용이 수조 원 규모로 커지면서, AI 회사들은 비상장 투자만으로는 감당하기 어려운 단계에 들어섰다. Anthropic은 2025년 말 상장 준비를 위해 법률 자문사를 선정했다는 보도가 나왔고, OpenAI도 2026년 초 은행들과 상장 가능성을 비공식 논의했다는 보도가 있었다. 두 회사 모두 상장 시점은 정하지 않았다고 밝혀 왔다.<sup class="fn"><a href="#n5" id="r5">5</a></sup></p>
+
+  <p>상장은 회사에 돈을 주는 대신 투명성을 요구한다. 분기마다 매출과 비용, 위험 요인을 공개해야 한다. 만약 2027년에 대형 AI 회사가 상장한다면, 우리는 처음으로 'AI가 정말 돈을 버는가'라는 질문에 대해 회사의 주장이 아니라 감사받은 숫자로 답을 얻게 된다. 6장에서 다룰 거품 논쟁에 가장 확실한 자료가 될 것이다.</p>
+
+  <aside class="box forecast">
+    <span class="label">2027 전망</span>
+    <ul class="fc">
+      <li><span class="conf">●●●</span>세 프런티어 회사는 2027년에도 한두 달 간격으로 주력 모델을 바꾼다. 어느 한 곳이 반년 이상 압도적 1위를 지키기는 어렵다.</li>
+      <li><span class="conf">●●●</span>같은 성능의 가격은 계속 떨어진다. 기업의 관심은 모델 단가에서 작업당 비용과 '모델을 바꿔 끼우는 능력'으로 옮겨 간다.</li>
+      <li><span class="conf">●●○</span>중국 공개 모델은 성능에서 미국 최상위와 수개월 차이를 유지하며 '쓸 만한 무료 모델' 시장을 주도한다.</li>
+      <li><span class="conf">●○○</span>대형 AI 회사 가운데 적어도 한 곳이 2027년 안에 상장 절차를 공식화한다.</li>
+    </ul>
+  </aside>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>최상위 모델은 3~4주마다 바뀌고 점수 차는 1~2점이다. 최고 성능을 오래 독점하기 어려워졌다.</li>
+      <li>API 정가는 비슷해졌지만 작업당 비용은 몇 배씩 다르다. 모델 선택 기준이 연비로 바뀐다.</li>
+      <li>중국은 실용급 모델을 공개하고, 각국은 소버린 AI를 키운다.</li>
+      <li>AI 회사의 상장은 'AI가 돈을 버는가'를 숫자로 확인할 기회가 된다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">생각해 볼 질문</span>
+    <ol>
+      <li>우리 팀이 쓰는 AI 도구를 내일 다른 회사 제품으로 바꿔야 한다면, 무엇이 가장 어려울까?</li>
+      <li>최고 성능 모델이 꼭 필요한 일과 저렴한 모델로 충분한 일을 나눠 본다면?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">CNBC(2026.11.9), The Decoder, Fortune(2026.12.11) 등의 출시 보도. 순위는 Epoch AI ECI와 Artificial Analysis 지능 지수 기준이며 일부는 2차 보도에서 재인용. <a class="back" href="#r1">↩</a></li>
+      <li id="n2">각 사 발표 정가 기준. 작업당 비용 비교는 Artificial Analysis 평가의 2차 보도(SiliconANGLE, DeepLearning.AI The Batch). <a class="back" href="#r2">↩</a></li>
+      <li id="n3">공개일은 비교 블로그와 위키백과 등 2차 자료 기준이며 자료마다 하루 이틀 차이가 있다. <a class="back" href="#r3">↩</a></li>
+      <li id="n4">아시아경제, "독파모 업스테이지·SKT·LG 3파전…3차 평가 최종전 남았다", 2026.8.18. <a class="back" href="#r4">↩</a></li>
+      <li id="n5">Financial Times 보도를 인용한 MarketScreener(2025.12), Seeking Alpha의 OpenAI 상장 논의 보도(2026.1). 두 회사 모두 상장 시점은 결정되지 않았다고 밝혔다. <a class="back" href="#r5">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>

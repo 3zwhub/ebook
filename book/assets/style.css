@@ -406,3 +406,14 @@ sup.fn a { padding: 0 1px; }
 body.book-axpi { --accent: #4A2F6B; --accent-soft: #EEE8F4; }
 [data-theme="sepia"] body.book-axpi { --accent: #5A3460; --accent-soft: #E7D9C9; }
 [data-theme="dark"] body.book-axpi { --accent: #C1A8E0; --accent-soft: #2B2433; }
+
+/* 책 3(2027 AI 전망서) 고유 색과 전망 상자 */
+body.book-2027 { --accent: #1E5F57; --accent-soft: #E3F0EC; }
+[data-theme="sepia"] body.book-2027 { --accent: #2F5E4E; --accent-soft: #DCE3CF; }
+[data-theme="dark"] body.book-2027 { --accent: #7FC8B8; --accent-soft: #1F2E2B; }
+.shelf .bk.b3 { background: #1F4A44; }
+.box.forecast { border-left: 3px solid var(--accent); background: var(--accent-soft); }
+.box.forecast .fc { list-style: none; padding-left: 0; margin: .4em 0 0; }
+.box.forecast .fc li { position: relative; padding-left: 3.4em; margin: .6em 0; }
+.box.forecast .conf, .conf-inline { font-family: var(--sans); font-size: 11px; letter-spacing: .12em; color: var(--accent); white-space: nowrap; }
+.box.forecast .conf { position: absolute; left: 0; top: .25em; }

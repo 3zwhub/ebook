@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4장 연구실에 들어간 AI — 2027, AI의 다음 장면</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('book-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');if(t!=='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="book-2027" data-chapter="4">
+
+<div class="progress"><span></span></div>
+<header class="topbar">
+  <button class="icon-btn menu-btn" aria-label="목차 열기" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+  </button>
+  <a class="topbar-title" href="index.html">4장 · 연구실에 들어간 AI</a>
+  <button class="icon-btn theme-btn" aria-label="화면 모드 바꾸기 (밝게 · 세피아 · 어둡게)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+  </button>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="책 차례"></nav>
+<div class="scrim"></div>
+
+<main class="page">
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="part">1부 · 기술</div>
+    <div class="num">04</div>
+    <h1>연구실에<br>들어간 AI</h1>
+    <p class="subtitle">발견의 속도를 바꾸려는 시도</p>
+  </header>
+
+  <div class="summary">
+    <span class="label">이 장에서 다루는 것</span>
+    <ul>
+      <li>AI는 단백질 구조 예측으로 노벨상을 받은 데 이어, 가설을 세우고 실험을 설계하는 '연구자' 역할로 넓혀 가고 있다.</li>
+      <li>수학, 알고리즘, 소재처럼 결과를 검증하기 쉬운 분야에서 먼저 성과가 난다.</li>
+      <li>2027년의 관건은 '논문 한 편'이 아니라 '연구 과정 전체의 속도'다.</li>
+    </ul>
+  </div>
+
+  <p>2024년 노벨 화학상은 단백질 구조를 예측하는 AI, 알파폴드를 만든 구글 딥마인드의 데미스 허사비스와 존 점퍼에게 돌아갔다(단백질 설계 연구자 데이비드 베이커와 공동 수상). 수십 년 동안 실험으로 한 개씩 밝혀 오던 단백질 구조를 AI가 2억 개 넘게 예측해 공개한 일이다. 과학계가 AI를 '쓸 만한 도구'에서 '발견의 주체'로 다시 보게 된 계기였다.</p>
+
+  <p>그 뒤 2년 동안 질문은 한 걸음 더 나아갔다. AI가 정해진 문제를 푸는 데 그치지 않고, 어떤 문제를 풀지 정하고, 실험을 설계하고, 결과를 해석하는 연구 과정 전체를 맡을 수 있을까?</p>
+
+  <h2><span class="sec-no">4.1</span><span class="t">AI 과학자의 등장</span></h2>
+
+  <p>2025년부터 'AI 과학자'라는 이름의 시스템들이 잇달아 나왔다. 일본의 사카나 AI가 공개한 시스템은 연구 아이디어를 내고, 실험 코드를 짜서 돌리고, 결과를 그래프로 그려 논문 형식으로 정리하고, 스스로 심사까지 했다. 구글 딥마인드의 알파이볼브(AlphaEvolve)는 언어 모델과 진화 알고리즘을 결합해 수학과 컴퓨터 과학의 오래된 문제에서 사람이 찾지 못한 더 나은 풀이를 내놓았다.<sup class="fn"><a href="#n1" id="r1">1</a></sup> 2026년에는 이런 시스템이 수학, 이론 물리, 코드 최적화 분야에서 잇달아 새 결과를 냈다는 보고가 쏟아졌다.<sup class="fn"><a href="#n2" id="r2">2</a></sup></p>
+
+  <p>공통점이 있다. 모두 <strong>답이 맞는지 빨리 확인할 수 있는 분야</strong>다. 수학 증명은 검증할 수 있고, 알고리즘은 돌려 보면 빠른지 느린지 알 수 있다. 1장에서 본 코딩 에이전트가 빨리 발전한 것과 같은 원리다. AI는 스스로 시도하고 채점받을 수 있는 곳에서 가장 빨리 늘었다.</p>
+
+  <h2><span class="sec-no">4.2</span><span class="t">실험실이라는 병목</span></h2>
+
+  <p>반대로 생물학, 화학, 소재처럼 실제로 실험해 봐야 답을 아는 분야에서는 AI의 속도가 실험실의 속도에 묶인다. AI가 하룻밤에 신약 후보 1만 개를 설계해도, 그것을 합성하고 세포에 넣어 보는 데는 몇 주가 걸린다. 그래서 2026년의 흐름은 AI와 자동화 실험실을 묶는 쪽으로 가고 있다. 로봇 팔이 시약을 섞고, 측정 장비가 결과를 읽고, AI가 다음 실험을 정하는 순환을 사람 없이 밤낮으로 돌리는 것이다.</p>
+
+  <aside class="box case">
+    <span class="label">비유</span>
+    <h4>요리사와 주방</h4>
+    <p>아무리 뛰어난 요리사도 주방이 좁으면 하루에 만들 수 있는 요리의 수가 정해진다. 지금 AI 과학자의 처지가 그렇다. 머리(모델)는 빠르게 좋아지는데 주방(실험 설비)은 그대로다. 2027년 과학 분야의 진짜 경쟁은 더 똑똑한 AI보다 <strong>AI가 쓸 수 있는 주방</strong>, 곧 자동화된 실험 설비와 고품질 데이터를 누가 더 많이 갖추느냐가 될 것이다.</p>
+  </aside>
+
+  <p>반도체도 예외가 아니다. 새로운 공정 조건이나 소재를 찾는 일은 웨이퍼를 실제로 굽고 재 봐야 하는 실험의 연속이다. AI가 시뮬레이션으로 후보를 좁히고, 꼭 필요한 실험만 골라 주면 개발 기간을 크게 줄일 수 있다. 반도체 회사들이 디지털 트윈과 AI 기반 실험 설계에 투자를 늘리는 이유다.</p>
+
+  <h2><span class="sec-no">4.3</span><span class="t">신중론</span></h2>
+
+  <p>과장을 경계하는 목소리도 크다. AI 과학자 시스템들의 한계를 정리한 연구들은 AI가 만든 논문 상당수가 그럴듯하지만 새롭지 않거나, 실험 설계에 허점이 있거나, 이미 알려진 결과를 다시 발견한 것이라고 지적한다.<sup class="fn"><a href="#n3" id="r3">3</a></sup> 또 AI가 내놓은 결과를 사람이 검증하는 데 드는 시간이 오히려 늘어나는 문제도 있다. 연구자의 일이 '직접 하는 사람'에서 'AI의 결과를 심사하는 사람'으로 바뀌는 것이다.</p>
+
+  <p>그래도 방향은 분명하다. 2027년의 과학은 "AI가 노벨상을 받을 발견을 하느냐"보다 "연구자 한 명이 1년에 시도할 수 있는 가설의 수가 몇 배로 늘어나느냐"로 바뀔 것이다. 큰 발견은 대개 많은 시도 끝에 나온다. 시도의 비용이 떨어지면 발견의 확률은 올라간다.</p>
+
+  <aside class="box forecast">
+    <span class="label">2027 전망</span>
+    <ul class="fc">
+      <li><span class="conf">●●●</span>수학·알고리즘 분야에서 AI가 주도한 새 결과가 주요 학술지와 학회에 정식으로 실리는 일이 흔해진다.</li>
+      <li><span class="conf">●●○</span>제약·소재 기업들이 'AI+자동화 실험실'에 대한 대형 투자를 잇달아 발표한다.</li>
+      <li><span class="conf">●○○</span>AI가 설계에 깊이 관여한 신약 후보가 후기 임상에서 의미 있는 결과를 낸다. 다만 신약 승인까지는 몇 년이 더 걸린다.</li>
+    </ul>
+  </aside>
+
+  <section class="keypoints">
+    <span class="label">핵심 정리</span>
+    <ul>
+      <li>AI는 문제를 푸는 도구에서 연구 과정 전체를 맡는 '과학자'로 넓혀 가고 있다.</li>
+      <li>검증이 쉬운 분야(수학, 알고리즘)에서 먼저 성과가 나고, 실험이 필요한 분야는 실험실 속도에 묶인다.</li>
+      <li>그래서 경쟁의 핵심은 자동화된 실험 설비와 데이터다.</li>
+      <li>연구자의 역할은 '직접 하는 사람'에서 'AI의 결과를 심사하는 사람'으로 옮겨 간다.</li>
+    </ul>
+  </section>
+
+  <section class="questions">
+    <span class="label">생각해 볼 질문</span>
+    <ol>
+      <li>우리 연구개발 과정에서 가장 오래 걸리는 단계는 '생각'인가, '실험'인가?</li>
+      <li>AI가 가설을 100배 많이 내놓는다면, 우리는 그중 무엇을 실험할지 어떻게 고를 것인가?</li>
+    </ol>
+  </section>
+
+  <section class="endnotes" aria-label="미주">
+    <span class="label">미주</span>
+    <ol>
+      <li id="n1">Sakana AI, "The AI Scientist"(2024~2025); Google DeepMind, "AlphaEvolve"(2025.5). 시스템 설명은 각 회사 발표와 관련 논문 기준. <a class="back" href="#r1">↩</a></li>
+      <li id="n2">arXiv, "On the science of autonomous research and discovery I"(2026.12) 등. 개별 성과의 동료 심사 여부는 사례마다 다르다. <a class="back" href="#r2">↩</a></li>
+      <li id="n3">AI 과학자 시스템의 한계를 다룬 입장 논문들(arXiv, 2025~2026). <a class="back" href="#r3">↩</a></li>
+    </ol>
+  </section>
+</article>
+<nav class="chapter-nav" id="chapter-nav" aria-label="장 이동"></nav>
+</main>
+
+<script src="meta.js"></script>
+<script src="../assets/book.js"></script>
+</body>
+</html>
