@@ -417,3 +417,25 @@ body.book-2027 { --accent: #1E5F57; --accent-soft: #E3F0EC; }
 .box.forecast .fc li { position: relative; padding-left: 3.4em; margin: .6em 0; }
 .box.forecast .conf, .conf-inline { font-family: var(--sans); font-size: 11px; letter-spacing: .12em; color: var(--accent); white-space: nowrap; }
 .box.forecast .conf { position: absolute; left: 0; top: .25em; }
+
+/* 책 4(계단이 없는 문 앞에서) 고유 색과 연습 화면 */
+body.book-door { --accent: #8A4B2A; --accent-soft: #F5E9E0; }
+[data-theme="sepia"] body.book-door { --accent: #84431F; --accent-soft: #EBD9BD; }
+[data-theme="dark"] body.book-door { --accent: #E0A783; --accent-soft: #35281F; }
+.shelf .bk.b4 { background: #6E3B22; }
+.practice { margin: 1.6em 0; padding: 1.4em 1.5em; border: 1px solid var(--rule); border-radius: 6px; font-family: var(--sans); font-size: 14.5px; line-height: 1.7; }
+.practice [hidden] { display: none; }
+.practice .pr-row { display: block; }
+.practice output { float: right; font-weight: 700; color: var(--accent); }
+.practice input { accent-color: var(--accent); }
+.practice input[type="range"] { width: 100%; margin: .5em 0 1em; }
+.pr-stage { margin: .6em 0 1.2em; padding: 1.8em 1.4em 1.4em; background: var(--accent-soft); border-radius: 6px; text-align: center; }
+.pr-step { font-size: 13px; font-weight: 700; color: var(--accent); }
+.pr-text { min-height: 7.5em; display: grid; place-items: center; font-family: var(--serif); font-size: 1.1rem; line-height: 1.75; }
+.pr-time { font-size: 1.5rem; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+.pr-track { height: 4px; margin-top: .8em; border-radius: 2px; background: var(--rule); overflow: hidden; }
+.pr-track span { display: block; height: 100%; width: 0; background: var(--accent); }
+.pr-btns { display: flex; flex-wrap: wrap; align-items: center; gap: .7em; }
+.pr-btns button { min-height: 44px; padding: 0 1.2em; border: 1px solid var(--accent); border-radius: 6px; background: transparent; color: var(--accent); font: 500 15px var(--sans); cursor: pointer; }
+.pr-btns .pr-main { background: var(--accent); color: var(--paper); }
+#pr-after { margin-top: 1.4em; padding-top: 1.2em; border-top: 1px solid var(--rule); }
