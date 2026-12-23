@@ -443,3 +443,5 @@ body.book-door { --accent: #8A4B2A; --accent-soft: #F5E9E0; }
 .sn-pick button { min-height: 44px; padding: 0 1em; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink-soft); font: 500 14px var(--sans); cursor: pointer; }
 .sn-pick button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 .practice textarea { display: block; width: 100%; margin: .5em 0 1em; padding: .8em 1em; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); font: 16px/1.7 var(--sans); resize: vertical; }
+
+.book-door .chapter p.pull { text-indent: 0; margin: 2.2rem 0; }
