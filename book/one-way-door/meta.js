@@ -23,6 +23,7 @@ window.BOOK = {
     { label: '4부', title: '지도 — 모든 전략을 한 장에', chapters: [
       { n: 10, title: '글쓰기와 자기확언', ready: true },
       { n: 11, title: '전략의 전체 지도', ready: true },
+      { n: 12, title: '마음근력으로 다시 보기', ready: true },
     ]},
     { label: '부록', chapters: [
       { id: 'practice', file: 'practice.html', short: 'A', long: '부록 A', title: '상상 노출 연습실', ready: true },
