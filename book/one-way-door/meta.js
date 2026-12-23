@@ -25,6 +25,10 @@ window.BOOK = {
       { n: 11, title: '전략의 전체 지도', ready: true },
       { n: 12, title: '마음근력으로 다시 보기', ready: true },
     ]},
+    { label: '5부', title: '바탕 — 나를 바꾸는 루틴', chapters: [
+      { n: 13, title: '나를 바꾼다는 것의 원리', ready: true },
+      { n: 14, title: '체질을 바꾸는 루틴', ready: true },
+    ]},
     { label: '부록', chapters: [
       { id: 'practice', file: 'practice.html', short: 'A', long: '부록 A', title: '상상 노출 연습실', ready: true },
       { id: 'evidence', file: 'evidence.html', short: 'B', long: '부록 B', title: '근거표', ready: true },
