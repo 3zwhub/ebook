@@ -15,6 +15,11 @@ window.BOOK = {
       { n: 5, title: '4주 전략', ready: true },
       { n: 6, title: '다시 도망치고 싶을 때', ready: true },
     ]},
+    { label: '3부', title: '순간 — 알면서도 무너질 때', chapters: [
+      { n: 7, title: '알면서도 최악의 수를 두는 이유', ready: true },
+      { n: 8, title: '왜 명상보다 독서일까', ready: true },
+      { n: 9, title: '결정적 순간의 우선순위', ready: true },
+    ]},
     { label: '부록', chapters: [
       { id: 'practice', file: 'practice.html', short: 'A', long: '부록 A', title: '상상 노출 연습실', ready: true },
       { id: 'evidence', file: 'evidence.html', short: 'B', long: '부록 B', title: '근거표', ready: true },

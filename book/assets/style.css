@@ -439,3 +439,7 @@ body.book-door { --accent: #8A4B2A; --accent-soft: #F5E9E0; }
 .pr-btns button { min-height: 44px; padding: 0 1.2em; border: 1px solid var(--accent); border-radius: 6px; background: transparent; color: var(--accent); font: 500 15px var(--sans); cursor: pointer; }
 .pr-btns .pr-main { background: var(--accent); color: var(--paper); }
 #pr-after { margin-top: 1.4em; padding-top: 1.2em; border-top: 1px solid var(--rule); }
+.sn-pick { display: flex; flex-wrap: wrap; gap: .5em; margin-bottom: 1.2em; }
+.sn-pick button { min-height: 44px; padding: 0 1em; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink-soft); font: 500 14px var(--sans); cursor: pointer; }
+.sn-pick button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.practice textarea { display: block; width: 100%; margin: .5em 0 1em; padding: .8em 1em; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); font: 16px/1.7 var(--sans); resize: vertical; }
